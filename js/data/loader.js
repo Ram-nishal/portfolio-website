@@ -42,7 +42,6 @@ const REQUIRED_SECTIONS = [
     "skills",
     "projects",
     "certifications",
-    "timeline",
     "achievements",
     "contact",
     "social",

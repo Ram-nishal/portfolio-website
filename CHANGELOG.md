@@ -532,3 +532,15 @@ v3.0.0-component-architecture
 
 ### Notes
 - Timeline layout redesign is currently in progress and will be completed in the next release.
+
+## [Unreleased]
+
+### Removed
+- Removed the Timeline section and its associated components, styles, animations, navigation entry, HTML section, and data configuration.
+- Timeline development has been deferred to a future project iteration.
+- Removed Timeline initialization from the application bootstrap flow.
+
+### Reason
+- Simplified the current portfolio architecture.
+- Removed the unstable Timeline implementation while preserving the rest of the portfolio sections.
+- Timeline will be redesigned and reintroduced in a future iteration.
