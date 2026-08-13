@@ -36,7 +36,7 @@
             "Java Developer",
             "ServiceNow Developer"
         ],
-        "location": "Chennai , Tamil Nadu , India",
+        "location": "Chennai, Tamil Nadu, India",
         "email": "ramnishal66@gmail.com",
         "phone": "+91 73387 06066",
         "availability": "",
@@ -105,180 +105,130 @@
     },
 
     "about": {
-
         "title": "About Me",
-
         "subtitle": "Who I Am",
-
         "description": [
-
-            "I am a Full Stack Developer with a strong interest in Artificial Intelligence, Web Technologies and Software Engineering.I am a Full Stack Developer with a strong interest in Artificial Intelligence, Web Technologies and Software Engineering.I am a Full Stack Developer with a strong interest in Artificial Intelligence, Web Technologies and Software Engineering.",
-
+            "I am a Full Stack Developer with a strong interest in Artificial Intelligence, Web Technologies and Software Engineering. I enjoy exploring modern technologies and applying them to practical software solutions.",
             "I enjoy designing scalable applications, solving challenging problems and building modern user experiences."
-
         ],
-
-        "statistics":[
-
+        "statistics": [
             {
-                "value":"15+",
-                "label":"Projects"
+                "value": "15+",
+                "label": "Projects"
             },
-
             {
-                "value":"8+",
-                "label":"Certifications"
+                "value": "8+",
+                "label": "Certifications"
             },
-
             {
-                "value":"3",
-                "label":"Internships"
+                "value": "3",
+                "label": "Internships"
             },
-
             {
-                "value":"2",
-                "label":"Research Works"
+                "value": "2",
+                "label": "Research Works"
             }
-
         ],
-
-        "highlights":[
-
+        "highlights": [
             {
-                "icon":"💻",
-                "title":"Full Stack",
-                "description":"Building scalable web applications using modern frontend and backend technologies."
+                "icon": "💻",
+                "title": "Full Stack",
+                "description": "Building scalable web applications using modern frontend and backend technologies."
             },
-
             {
-                "icon":"🤖",
-                "title":"Artificial Intelligence",
-                "description":"Developing intelligent systems using Machine Learning and Deep Learning techniques."
+                "icon": "🤖",
+                "title": "Artificial Intelligence",
+                "description": "Developing intelligent systems using Machine Learning and Deep Learning techniques."
             },
-
             {
-                "icon":"☕",
-                "title":"Java Development",
-                "description":"Designing object-oriented applications and backend services using Java."
+                "icon": "☕",
+                "title": "Java Development",
+                "description": "Designing object-oriented applications and backend services using Java."
             },
-
             {
-                "icon":"☁️",
-                "title":"Cloud & ServiceNow",
-                "description":"Working with cloud platforms and enterprise workflow automation using ServiceNow."
+                "icon": "☁️",
+                "title": "Cloud & ServiceNow",
+                "description": "Working with cloud platforms and enterprise workflow automation using ServiceNow."
             }
-
         ]
-
     },
 
     "education": {
-
         "title": "EDUCATION",
-
         "subtitle": "Academic Background",
-
         "description": "My academic journey has provided a strong foundation in computer science, software engineering, artificial intelligence and modern web technologies while encouraging continuous learning through research and practical projects.",
-
-        "items":[
+        "items": [
             {
-                "course":"Bachelor of Engineering - Computer Science and Engineering",
-                "institution":"R.M.K. Engineering College",
-                "board":"Autonomous Institution",
-                "duration":"2023 – 2027",
-                "location":"Chennai, Tamil Nadu",
-                "score":"CGPA : --",
-                "description":"Currently pursuing a Bachelor's degree in Computer Science and Engineering with a focus on software development, artificial intelligence, machine learning, database systems and full stack web development.",
-                "logo":"assets/education/rmkec.png",
-                "website":"https://www.rmkec.ac.in"
+                "course": "Bachelor of Engineering - Computer Science and Engineering",
+                "institution": "R.M.K. Engineering College",
+                "board": "Autonomous Institution",
+                "duration": "2023 – 2027",
+                "location": "Chennai, Tamil Nadu",
+                "score": "CGPA : --",
+                "description": "Currently pursuing a Bachelor's degree in Computer Science and Engineering with a focus on software development, artificial intelligence, machine learning, database systems and full stack web development.",
+                "logo": "assets/education/rmkec.png",
+                "website": "https://www.rmkec.ac.in"
             },
             {
-                "course":"Higher Secondary - Computer Science, Mathematics",
-                "institution":"Velammal Vidyalaya",
-                "board":"CBSE",
-                "duration":"2021 – 2023",
-                "location":"Chennai, Tamil Nadu",
-                "score":"Percentage : --%",
-                "description":"Completed Higher Secondary education with Computer Science, Mathematics and Physics, developing a strong analytical and programming foundation.",
-                "logo":"assets/education/velammal.png",
-                "website":"https://velammalvidyalaya.in"
+                "course": "Higher Secondary - Computer Science, Mathematics",
+                "institution": "Velammal Vidyalaya",
+                "board": "CBSE",
+                "duration": "2021 – 2023",
+                "location": "Chennai, Tamil Nadu",
+                "score": "Percentage : --%",
+                "description": "Completed Higher Secondary education with Computer Science, Mathematics and Physics, developing a strong analytical and programming foundation.",
+                "logo": "assets/education/velammal.png",
+                "website": "https://velammalvidyalaya.in"
             },
             {
-                "course":"Secondary School",
-                "institution":"Velammal Vidyalaya",
-                "board":"CBSE",
-                "duration":"2020 – 2021",
-                "location":"Chennai, Tamil Nadu",
-                "score":"Percentage : --%",
-                "description":"Completed secondary education while building strong fundamentals in mathematics, science and problem solving.",
-                "logo":"assets/education/velammal.png",
-                "website":"https://velammalvidyalaya.in"
+                "course": "Secondary School",
+                "institution": "Velammal Vidyalaya",
+                "board": "CBSE",
+                "duration": "2020 – 2021",
+                "location": "Chennai, Tamil Nadu",
+                "score": "Percentage : --%",
+                "description": "Completed secondary education while building strong fundamentals in mathematics, science and problem solving.",
+                "logo": "assets/education/velammal.png",
+                "website": "https://velammalvidyalaya.in"
             }
         ]
-
     },
 
     "experience": {
-
         "title": "EXPERIENCE",
-
         "subtitle": "Professional Journey",
-
         "description": "My internships provided practical exposure to full stack development, web technologies, enterprise software and artificial intelligence while working on real-world projects in collaborative environments.",
-
         "items": [
-
             {
                 "company": "SystemTron",
-
                 "logo": "assets/logos/systemtron.png",
-
                 "website": "https://systemtron.in",
-
                 "role": "Web Development & Generative AI Intern",
-
                 "type": "Internship",
-
                 "duration": "Jun 2026 - Jul 2026",
-
                 "location": "Remote",
-
                 "description": "Developed responsive web applications while gaining hands-on experience with Generative AI concepts, frontend development and software engineering best practices.",
-
                 "technologies": [
                     "HTML",
                     "CSS",
                     "JavaScript",
                     "Java"
                 ],
-
-                "certificate":{
-
-                    "view":"https://drive.google.com/file/d/XXXXXXXX/view",
-
-                    "download":"https://drive.google.com/uc?export=download&id=XXXXXXXX"
-
+                "certificate": {
+                    "view": "https://drive.google.com/file/d/XXXXXXXX/view",
+                    "download": "https://drive.google.com/uc?export=download&id=XXXXXXXX"
                 }
             },
-
             {
                 "company": "RepuNext",
-
                 "logo": "assets/logos/repunext.png",
-
                 "website": "https://repunext.com",
-
                 "role": "Full Stack Development Intern",
-
                 "type": "Internship",
-
                 "duration": "May 2025 - Jun 2025",
-
                 "location": "Remote",
-
                 "description": "Built a Library Management System using the LAMP stack while working with backend development, database design and responsive user interfaces.",
-
-                "technologies":[
+                "technologies": [
                     "PHP",
                     "HTML",
                     "CSS",
@@ -286,419 +236,250 @@
                     "MySQL",
                     "XAMPP"
                 ],
-
-                "certificate":{
-
-                    "view":"https://drive.google.com/file/d/XXXXXXXX/view",
-
-                    "download":"https://drive.google.com/uc?export=download&id=XXXXXXXX"
-
+                "certificate": {
+                    "view": "https://drive.google.com/file/d/XXXXXXXX/view",
+                    "download": "https://drive.google.com/uc?export=download&id=XXXXXXXX"
                 }
             },
-
             {
-                "company":"Extazee Software",
-
-                "logo":"assets/logos/extazee.png",
-
-                "website":"https://extazee.com",
-
-                "role":"Web Development Intern",
-
-                "type":"Internship",
-
-                "duration":"Dec 2025",
-
-                "location":"Remote",
-
-                "description":"Worked on modern web development concepts including responsive layouts, reusable UI components and frontend development practices.",
-
-                "technologies":[
+                "company": "Extazee Software",
+                "logo": "assets/logos/extazee.png",
+                "website": "https://extazee.com",
+                "role": "Web Development Intern",
+                "type": "Internship",
+                "duration": "Dec 2025",
+                "location": "Remote",
+                "description": "Worked on modern web development concepts including responsive layouts, reusable UI components and frontend development practices.",
+                "technologies": [
                     "HTML",
                     "CSS",
                     "JavaScript"
                 ],
-
-                "certificate":{
-
-                    "view":"https://drive.google.com/file/d/XXXXXXXX/view",
-
-                    "download":"https://drive.google.com/uc?export=download&id=XXXXXXXX"
-
+                "certificate": {
+                    "view": "https://drive.google.com/file/d/XXXXXXXX/view",
+                    "download": "https://drive.google.com/uc?export=download&id=XXXXXXXX"
                 }
             }
-
         ]
-
     },
 
     "skills": {
-
         "title": "SKILLS",
-
         "subtitle": "Technologies & Expertise",
-
-        "description": "The technologies, frameworks and tools I use to design, develop and deploy modern software solutions.The technologies, frameworks and tools I use to design, develop and deploy modern software solutions.The technologies, frameworks and tools I use to design, develop and deploy modern software solutions.",
-
+        "description": "The technologies, frameworks and tools I use to design, develop and deploy modern software solutions.",
         "categories": [
-
-        {
-            "title": "Programming Languages",
-
-            "progress": true,
-
-            "items": [
-
-                {
-                    "name": "Java",
-                    "level": "Expert",
-                    "percentage": 95
-                },
-
-                {
-                    "name": "Python",
-                    "level": "Advanced",
-                    "percentage": 88
-                },
-
-                {
-                    "name": "JavaScript",
-                    "level": "Advanced",
-                    "percentage": 85
-                },
-
-                {
-                    "name": "C++",
-                    "level": "Intermediate",
-                    "percentage": 72
-                },
-
-                {
-                    "name": "PHP",
-                    "level": "Intermediate",
-                    "percentage": 70
-                }
-
-            ]
-        },
-
-        {
-            "title": "Frontend",
-            "items": [
-                "HTML",
-                "CSS",
-                "React",
-                "Bootstrap"
-            ]
-        },
-
-        {
-            "title": "Backend",
-            "items": [
-                "Node.js",
-                "Express.js",
-                "REST API"
-            ]
-        },
-
-        {
-            "title": "Database",
-            "items": [
-                "MySQL",
-                "MongoDB"
-            ]
-        },
-
-        {
-            "title": "Artificial Intelligence",
-            "items": [
-                "TensorFlow",
-                "OpenCV",
-                "Scikit-learn",
-                "Pandas",
-                "NumPy"
-            ]
-        },
-
-        {
-            "title": "Tools & Platforms",
-            "items": [
-                "Git",
-                "GitHub",
-                "VS Code",
-                "Postman",
-                "Figma",
-                "XAMPP",
-                "ServiceNow"
-            ]
-        }
-
-    ]
-
+            {
+                "title": "Programming Languages",
+                "progress": true,
+                "items": [
+                    {
+                        "name": "Java",
+                        "level": "Expert",
+                        "percentage": 95
+                    },
+                    {
+                        "name": "Python",
+                        "level": "Advanced",
+                        "percentage": 88
+                    },
+                    {
+                        "name": "JavaScript",
+                        "level": "Advanced",
+                        "percentage": 85
+                    },
+                    {
+                        "name": "C++",
+                        "level": "Intermediate",
+                        "percentage": 72
+                    },
+                    {
+                        "name": "PHP",
+                        "level": "Intermediate",
+                        "percentage": 70
+                    }
+                ]
+            },
+            {
+                "title": "Frontend",
+                "items": [
+                    "HTML",
+                    "CSS",
+                    "React",
+                    "Bootstrap"
+                ]
+            },
+            {
+                "title": "Backend",
+                "items": [
+                    "Node.js",
+                    "Express.js",
+                    "REST API"
+                ]
+            },
+            {
+                "title": "Database",
+                "items": [
+                    "MySQL",
+                    "MongoDB"
+                ]
+            },
+            {
+                "title": "Artificial Intelligence",
+                "items": [
+                    "TensorFlow",
+                    "OpenCV",
+                    "Scikit-learn",
+                    "Pandas",
+                    "NumPy"
+                ]
+            },
+            {
+                "title": "Tools & Platforms",
+                "items": [
+                    "Git",
+                    "GitHub",
+                    "VS Code",
+                    "Postman",
+                    "Figma",
+                    "XAMPP",
+                    "ServiceNow"
+                ]
+            }
+        ]
     },
 
     "projects": {
-
         "title": "PROJECTS",
-
         "subtitle": "Things I've Built",
-
         "description": "A collection of projects that demonstrate my experience in full-stack development, artificial intelligence, machine learning and software engineering.",
-
         "items": [
-
             {
-
                 "title": "RockGuard",
-
                 "subtitle": "AI Rockfall Prediction",
-
                 "description": "Deep learning based rockfall prediction using multimodal environmental data fusion.",
-
                 "image": "assets/projects/rockguard.png",
-
                 "technologies": [
-
                     "TensorFlow",
-
                     "Python",
-
                     "OpenCV",
-
                     "Flask"
-
                 ],
-
                 "github": "https://github.com/Ram-nishal/ai-content-authenticity-detector-using-metadata",
-
                 "demo": "https://example.com"
-
             },
-
             {
-
                 "title": "Detect AI Content",
-
                 "subtitle": "AI Content Authenticity Detector",
-
                 "description": "Deep learning based detection of AI-generated content using metadata analysis.",
-
                 "image": "assets/projects/ai-content-detector.png",
-
                 "technologies": [
-
                     "TensorFlow",
-
                     "Python",
-
                     "OpenCV",
-
                     "Flask"
-
                 ],
-
                 "github": "https://github.com/Ram-nishal/ai-content-authenticity-detector-using-metadata",
-
                 "demo": "https://example.com"
-
             }
-
         ]
-
     },
 
     "certifications": {
-
         "title": "CERTIFICATIONS",
-
         "subtitle": "Professional Certifications",
-
         "description": "Industry-recognized certifications that validate my knowledge in enterprise platforms, software development, databases, networking, cloud technologies and modern programming practices while supporting my continuous learning journey.",
-
         "items": [
-
             {
-
                 "name": "ServiceNow Certified System Administrator",
-
                 "issuer": "ServiceNow",
-
                 "level": "Professional Certification",
-
                 "issued": "Apr 2026",
-
                 "expiry": "",
-
                 "description": "Validated my ability to configure, administer and maintain ServiceNow instances while managing users, security, workflows, forms and platform administration.",
-
                 "skills": [
-
                     "ServiceNow",
-
                     "Administration",
-
                     "Workflow",
-
                     "ITSM"
-
                 ],
-
                 "logo": "assets/certifications/servicenow.svg",
-
                 "website": "https://www.servicenow.com",
-
-                "credential": "",
-
+                "credential": "www.example.com",
                 "certificate": ""
-
             },
-
             {
-
                 "name": "ServiceNow Certified Application Developer",
-
                 "issuer": "ServiceNow",
-
                 "level": "Professional Certification",
-
                 "issued": "Apr 2026",
-
                 "expiry": "",
-
                 "description": "Validated my ability to design, develop and deploy custom applications on the ServiceNow platform using best development practices.",
-
                 "skills": [
-
                     "ServiceNow",
-
                     "Application Development",
-
                     "JavaScript",
-
                     "Flow Designer"
-
                 ],
-
                 "logo": "assets/certifications/servicenow.svg",
-
                 "website": "https://www.servicenow.com",
-
                 "credential": "",
-
                 "certificate": ""
-
             },
-
             {
-
                 "name": "Database Management Systems",
-
                 "issuer": "NPTEL",
-
                 "level": "Elite",
-
                 "issued": "Apr 2026",
-
                 "expiry": "",
-
                 "description": "Completed an in-depth study of relational databases, SQL, normalization, transactions, indexing and database design principles.",
-
                 "skills": [
-
                     "DBMS",
-
                     "SQL",
-
                     "Normalization",
-
                     "Transactions"
-
                 ],
-
                 "logo": "assets/certifications/nptel.png",
-
                 "website": "https://nptel.ac.in",
-
                 "credential": "",
-
                 "certificate": ""
-
             },
-
             {
-
                 "name": "Introduction to Internet of Things",
-
                 "issuer": "NPTEL",
-
                 "level": "Elite",
-
                 "issued": "May 2025",
-
                 "expiry": "",
-
                 "description": "Learned IoT architecture, communication protocols, sensors, embedded systems and real-world IoT applications.",
-
                 "skills": [
-
                     "IoT",
-
                     "Sensors",
-
                     "Networking",
-
                     "Embedded Systems"
-
                 ],
-
                 "logo": "assets/certifications/nptel.png",
-
                 "website": "https://nptel.ac.in",
-
                 "credential": "",
-
                 "certificate": ""
-
             },
-
             {
-
                 "name": "Demystifying Networking",
-
                 "issuer": "NPTEL",
-
                 "level": "Elite",
-
                 "issued": "Sep 2025",
-
                 "expiry": "",
-
                 "description": "Studied computer networking fundamentals including routing, switching, TCP/IP, DNS, HTTP and network security concepts.",
-
                 "skills": [
-
                     "Networking",
-
                     "TCP/IP",
-
                     "Routing",
-
                     "DNS"
-
                 ],
-
                 "logo": "assets/certifications/nptel.png",
-
                 "website": "https://nptel.ac.in",
-
                 "credential": "",
-
                 "certificate": ""
-
             }
-
         ]
-
     },
 
     "achievements": {
@@ -709,13 +490,15 @@
 
     "contact": {
         "title": "Get In Touch",
-        "subtitle": "",
-        "description": ""
+        "subtitle": "Let's connect.",
+        "description": "Have a project, opportunity, or idea you'd like to discuss? Feel free to get in touch.",
+        "heading": "Let's build something useful.",
+        "message": "I'm always open to discussing new projects, ideas, opportunities, internships, and ways to create something meaningful."
     },
 
     "social": {
-        "github": "",
-        "linkedin": "",
+        "github": "www.github.com/Ram-nishal",
+        "linkedin": "https://www.linkedin.com/feed/",
         "leetcode": "",
         "hackerrank": "",
         "email": "",

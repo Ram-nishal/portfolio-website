@@ -43,6 +43,9 @@ import { initializeCertifications } from "../sections/certifications/certificati
 
 import { initializeCertificationAnimation } from "../sections/certifications/certificationAnimation.js";
 
+import { initializeContact } from "../sections/contact/contact.js";
+
+import { initializeContactAnimation } from "../sections/contact/contactAnimation.js";
 
 /* ==========================================================
    Portfolio Website
@@ -96,6 +99,10 @@ async function initializeApplication() {
         initializeCertifications();
 
         initializeCertificationAnimation();
+
+        initializeContact();
+
+        initializeContactAnimation();
 
         setLoaded(true);
 
