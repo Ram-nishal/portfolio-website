@@ -561,3 +561,72 @@ v3.0.0-component-architecture
 ### Notes
 - Timeline functionality has been intentionally deferred to a future project iteration.
 - Footer implementation will be completed as the final UI component.
+
+# Changelog
+
+All notable changes to this project are documented here.
+
+---
+
+## [v1.0.0-prototype] - 2026-08-14
+
+### Added
+- Completed the first functional prototype of the portfolio website.
+- Implemented dynamic portfolio content loading through JSON.
+- Implemented responsive navigation system.
+- Implemented dark/light theme switching.
+- Implemented theme transition animation.
+- Implemented smooth scrolling and active navigation section handling.
+- Implemented Hero section.
+- Implemented About section with statistics and highlights.
+- Implemented Skills section with categorized technologies and progress indicators.
+- Implemented Projects section with project information and technology tags.
+- Implemented Experience section with internship details.
+- Implemented Education section with academic information.
+- Implemented Certifications section with certification details.
+- Implemented Contact section with contact information and social links.
+- Implemented Footer section with portfolio metadata and social links.
+- Added responsive layouts for desktop, tablet and mobile screens.
+- Added reusable section and component rendering architecture.
+- Added centralized application state management.
+- Added modular JavaScript architecture for individual sections and features.
+- Added JSON-based portfolio data management.
+- Added animation and scroll-reveal functionality for supported sections.
+
+### Changed
+- Finalized the overall portfolio layout and section structure.
+- Finalized the Contact section.
+- Finalized the Footer section.
+- Removed the experimental Timeline implementation from the current prototype.
+- Reserved Timeline functionality for a future project iteration.
+- Improved responsive behavior across the portfolio.
+- Consolidated the project into a stable first prototype structure.
+
+### Removed
+- Experimental Timeline section and related implementation files.
+- Unstable Timeline rendering and horizontal-scroll implementation.
+
+### Fixed
+- Fixed section initialization and rendering issues.
+- Fixed module import/export issues encountered during development.
+- Fixed responsive layout issues across multiple sections.
+- Fixed theme and navigation integration issues.
+- Fixed dynamic JSON data loading and section rendering flow.
+
+### Prototype Status
+- **Prototype:** First completed functional prototype
+- **Status:** Stable baseline for future development
+- **Next Phase:** Feature expansion, visual refinement and performance improvements
+
+---
+
+## Previous Releases
+
+### [v1.2.0-rendering-engine] - 2026-07-16
+- Added reusable section rendering engine.
+- Improved modular section architecture.
+- Added application state management.
+- Established the foundation for dynamic portfolio rendering.
+
+### [v1.0.0-project-foundation]
+- Established the initial project structure and foundation.
