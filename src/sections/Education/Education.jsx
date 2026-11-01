@@ -23,8 +23,10 @@ export function Education({ education = {} }) {
         {items.map((item, idx) => (
           <Card key={idx} variant="experience">
             <div className={styles.headerBlock}>
-              <h3 className={styles.companyName}>{item.institution}</h3>
-              <div className={styles.roleTitle}>{item.course}</div>
+              {/* Qualification in top accent title position */}
+              <h3 className={styles.companyName}>{item.course}</h3>
+              {/* Institution name in subtitle position */}
+              <div className={styles.roleTitle}>{item.institution}</div>
               <div className={styles.metaRow}>
                 {item.duration && <span className={styles.dateRange}>{item.duration}</span>}
                 {item.location && <span className={styles.modeBadge}>{item.location}</span>}
