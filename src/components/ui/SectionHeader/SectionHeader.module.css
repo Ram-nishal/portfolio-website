@@ -31,8 +31,16 @@
 .description {
   font-size: 1.05rem;
   color: var(--text-secondary);
-  max-width: 680px;
-  line-height: 1.6;
+  max-width: 960px;
+  width: 85%;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .description {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 
 .center .description {

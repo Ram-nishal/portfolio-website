@@ -8,8 +8,16 @@
   font-size: 1.1rem;
   line-height: 1.7;
   color: var(--text-secondary);
-  max-width: 800px;
+  max-width: 960px;
+  width: 85%;
   margin-bottom: 32px;
+}
+
+@media (max-width: 900px) {
+  .description {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 
 .highlightRow {

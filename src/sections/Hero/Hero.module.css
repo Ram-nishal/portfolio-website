@@ -4,7 +4,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 80px 24px 60px;
+  padding: 80px 24px 80px;
+}
+
+@media (max-width: 900px) {
+  .heroSection {
+    padding: 60px 20px 105px;
+  }
 }
 
 .container {
@@ -21,12 +27,13 @@
     flex-direction: column-reverse;
     text-align: center;
     gap: 36px;
+    margin-bottom: 16px;
   }
 }
 
 .textCol {
   flex: 1;
-  max-width: 650px;
+  max-width: 720px;
 }
 
 .greeting {
@@ -64,7 +71,14 @@
   line-height: 1.65;
   color: var(--text-secondary);
   margin-bottom: 32px;
+  max-width: 90%;
   animation: heroRise 0.6s ease 0.4s both;
+}
+
+@media (max-width: 900px) {
+  .description {
+    max-width: 100%;
+  }
 }
 
 .actionRow {
@@ -78,6 +92,7 @@
 @media (max-width: 900px) {
   .actionRow {
     justify-content: center;
+    margin-bottom: 10px;
   }
 }
 
