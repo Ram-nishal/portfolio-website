@@ -1,0 +1,42 @@
+export const THEME_PRESETS = [
+  {
+    id: 'cyber-dark',
+    name: 'Cyber Dark',
+    mode: 'dark',
+    accent: '#38bdf8',
+    surface: '#111827',
+    background: '#0b0f19',
+  },
+  {
+    id: 'emerald-dark',
+    name: 'Emerald Matrix',
+    mode: 'dark',
+    accent: '#10b981',
+    surface: '#0f172a',
+    background: '#060d17',
+  },
+  {
+    id: 'violet-dark',
+    name: 'Midnight Violet',
+    mode: 'dark',
+    accent: '#a855f7',
+    surface: '#18122b',
+    background: '#0e091c',
+  },
+  {
+    id: 'clean-light',
+    name: 'Clean Light',
+    mode: 'light',
+    accent: '#2563eb',
+    surface: '#ffffff',
+    background: '#f8fafc',
+  },
+  {
+    id: 'nordic-light',
+    name: 'Nordic Frost',
+    mode: 'light',
+    accent: '#0284c7',
+    surface: '#f1f5f9',
+    background: '#e2e8f0',
+  },
+];

@@ -5,11 +5,17 @@ Thumbs.db
 # VS Code
 .vscode/
 
-# Node modules (if you use npm later)
+# Node modules
 node_modules/
+
+# Production build
+dist/
+dist-ssr/
 
 # Logs
 *.log
 
 # Environment variables
 .env
+.env.local
+.env.production

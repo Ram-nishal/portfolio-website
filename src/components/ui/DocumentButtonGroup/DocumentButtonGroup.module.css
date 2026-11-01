@@ -1,0 +1,63 @@
+.group {
+  display: inline-flex;
+  align-items: stretch;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  overflow: hidden;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.group:hover {
+  transform: scale(var(--hover-scale, 1.06));
+  border-color: var(--border-accent);
+}
+
+/* Left label segment */
+.labelSegment {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border-right: 1px solid var(--border);
+  user-select: none;
+}
+
+/* Action segments (eye, download) */
+.actionSegment {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  color: var(--text-secondary);
+  background: var(--surface-1);
+  border-right: 1px solid var(--border);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.actionSegment:last-child {
+  border-right: none;
+}
+
+.actionSegment:hover {
+  color: var(--text-accent);
+}
+
+/* Click color swap with timed reset */
+.actionSegment:active,
+.actionSegment.filled {
+  background-color: var(--text-accent) !important;
+  color: var(--surface-1) !important;
+}
+
+.actionSegment:active svg,
+.actionSegment.filled svg {
+  stroke: var(--surface-1) !important;
+}

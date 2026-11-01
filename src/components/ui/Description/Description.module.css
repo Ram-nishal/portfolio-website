@@ -1,0 +1,11 @@
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.justify {
+  text-align: justify;
+  text-align-last: left;
+  hyphens: auto;
+}

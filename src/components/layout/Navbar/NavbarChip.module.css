@@ -1,0 +1,35 @@
+.chip {
+  background: var(--neu-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: 
+    3px 3px 8px var(--neu-shadow-dark),
+    -3px -3px 8px var(--neu-shadow-light);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.chip:hover {
+  transform: scale(var(--hover-scale, 1.06));
+  border-color: var(--border-accent);
+}
+
+.chip:active {
+  box-shadow: 
+    inset 2px 2px 5px var(--neu-shadow-dark),
+    inset -2px -2px 5px var(--neu-shadow-light);
+}
+
+/* In pure glass mode, chips become translucent with standard borders */
+[data-navbar-style='glass'] .chip {
+  background: color-mix(in srgb, var(--surface-1) 40%, transparent);
+  box-shadow: none;
+  backdrop-filter: blur(8px);
+}
+
+/* In pure neumorphic mode, chips blend seamlessly into the opaque bar */
+[data-navbar-style='neumorphic'] .chip {
+  background: var(--surface-2);
+}

@@ -1,0 +1,121 @@
+.card {
+  position: relative;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  padding: 20px;
+  box-sizing: border-box;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Default hover */
+.card:hover {
+  border-color: var(--border-accent);
+}
+
+/* Variant: Stat */
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px 16px;
+  transition: transform var(--transition-fast);
+}
+
+.stat:hover,
+.stat:focus-visible {
+  transform: scale(var(--hover-scale, 1.06));
+}
+
+.statValue {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-accent);
+  margin-bottom: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.3px;
+}
+
+/* Variant: Highlight (True Color Swap on Hover) */
+.highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: default;
+  user-select: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform var(--transition-fast);
+}
+
+.highlight:hover,
+.highlight:focus-visible {
+  background: var(--text-accent);
+  color: var(--surface-1);
+  border-color: var(--text-accent);
+  transform: scale(var(--hover-scale, 1.06));
+}
+
+.highlight .icon {
+  color: var(--text-accent);
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.highlight:hover .icon,
+.highlight:focus-visible .icon {
+  color: var(--surface-1);
+}
+
+.highlight:hover .icon svg,
+.highlight:focus-visible .icon svg {
+  stroke: var(--surface-1);
+}
+
+/* Variant: Project */
+.project {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  padding: 18px;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.project:hover,
+.project:focus-within {
+  transform: scale(var(--hover-scale, 1.06));
+  z-index: 3;
+  border-color: var(--border-accent);
+}
+
+/* Variant: Experience */
+.experience {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.experience:hover,
+.experience:focus-within {
+  transform: scale(var(--hover-scale, 1.06));
+  z-index: 3;
+  border-color: var(--border-accent);
+}

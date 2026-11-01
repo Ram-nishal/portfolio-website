@@ -1,0 +1,46 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background-color 0.2s ease, color 0.2s ease, border-color var(--transition-fast);
+  user-select: none;
+}
+
+.button:hover {
+  transform: scale(var(--hover-scale, 1.06));
+  border-color: var(--border-accent);
+}
+
+.primary {
+  background: var(--text-accent);
+  color: var(--surface-1);
+  border-color: var(--text-accent);
+  font-weight: 600;
+}
+
+.primary:hover {
+  background: var(--text-accent);
+  color: var(--surface-1);
+}
+
+/* Single-action timed fill swap */
+.button:active,
+.button.filled {
+  background-color: var(--text-accent) !important;
+  color: var(--surface-1) !important;
+}
+
+.primary:active,
+.primary.filled {
+  background-color: var(--surface-1) !important;
+  color: var(--text-accent) !important;
+}

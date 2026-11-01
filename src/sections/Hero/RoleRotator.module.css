@@ -1,0 +1,23 @@
+.wrapper {
+  display: inline-block;
+  min-height: 1.5em;
+  font-weight: 700;
+  color: var(--text-accent);
+}
+
+.roleText {
+  display: inline-block;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.fadeExit {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.fadeEnter {
+  opacity: 0;
+  transform: translateY(-8px);
+}

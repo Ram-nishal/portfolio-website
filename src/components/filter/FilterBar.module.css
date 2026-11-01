@@ -1,0 +1,37 @@
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.chip {
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-transform: capitalize;
+}
+
+.chip:hover {
+  transform: scale(var(--hover-scale, 1.06));
+  color: var(--text-primary);
+  border-color: var(--border-accent);
+}
+
+.active {
+  background: var(--text-accent);
+  color: var(--surface-1);
+  border-color: var(--text-accent);
+  font-weight: 600;
+}
+
+.active:hover {
+  color: var(--surface-1);
+}

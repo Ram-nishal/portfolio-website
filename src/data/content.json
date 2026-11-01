@@ -1,0 +1,382 @@
+{
+  "website": {
+    "title": "Ram Nishal M | Portfolio",
+    "description": "Portfolio of Ram Nishal M - AI Developer, Full Stack Developer and Java Developer.",
+    "version": "2.0.0",
+    "language": "en",
+    "defaultTheme": "dark"
+  },
+  "settings": {
+    "animations": true,
+    "navbarStyle": "hybrid"
+  },
+  "personal": {
+    "name": "Ram Nishal M",
+    "shortName": "RNM",
+    "roles": [
+      "Full Stack Developer",
+      "Java Developer",
+      "ServiceNow Developer"
+    ],
+    "location": "Chennai, Tamil Nadu, India",
+    "email": "ramnishal66@gmail.com",
+    "phone": "+91 73387 06066"
+  },
+  "navigation": {
+    "title": "RNM",
+    "items": [
+      { "label": "Home", "id": "hero" },
+      { "label": "About", "id": "about" },
+      { "label": "Skills", "id": "skills" },
+      { "label": "Projects", "id": "projects" },
+      { "label": "Experience", "id": "experience" },
+      { "label": "Education", "id": "education" },
+      { "label": "Certifications", "id": "certifications" },
+      { "label": "Contact", "id": "footer" }
+    ]
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Ram Nishal M",
+    "roles": [
+      "Full Stack Developer",
+      "Java Developer",
+      "ServiceNow Developer"
+    ],
+    "description": "Computer Science student passionate about AI, Full Stack Development, and building modern web applications that solve real-world problems.",
+    "photo": {
+      "shape": "circle",
+      "src": "assets/user/images/profile.jpg"
+    },
+    "resume": {
+      "icon": "file-text",
+      "label": "Resume",
+      "url": "assets/user/documents/Ram_Nishal_M_Resume.pdf",
+      "downloadUrl": "",
+      "fileName": "Ram_Nishal_M_Resume.pdf"
+    },
+    "cv": {
+      "icon": "file-cv",
+      "label": "CV",
+      "url": "",
+      "downloadUrl": "",
+      "fileName": "Ram_Nishal_M_CV.pdf"
+    },
+    "buttons": [
+      {
+        "label": "Contact Me",
+        "href": "#footer"
+      }
+    ]
+  },
+  "about": {
+    "sectionTitle": "About Me",
+    "sectionHeader": "Who I Am",
+    "sectionDescription": "Computer Science undergrad at R.M.K. Engineering College, building toward a career at the intersection of full stack development and applied AI. I like turning ideas into working software — from rockfall prediction models to everyday web apps — and building modern user experiences.",
+    "stats": [
+      { "value": 15, "suffix": "+", "label": "Projects" },
+      { "value": 8, "suffix": "+", "label": "Certifications" },
+      { "value": 3, "suffix": "", "label": "Internships" },
+      { "value": 2, "suffix": "", "label": "Research Works" }
+    ],
+    "highlights": [
+      { "icon": "code", "label": "Full Stack" },
+      { "icon": "brain", "label": "Artificial Intelligence" },
+      { "icon": "coffee", "label": "Java Development" },
+      { "icon": "cloud", "label": "Cloud & ServiceNow" }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Skills",
+    "sectionHeader": "What I Work With",
+    "sectionDescription": "A mix of languages, frameworks, and tools I reach for regularly.",
+    "categories": [
+      {
+        "name": "Programming",
+        "pinned": true,
+        "items": [
+          { "name": "Java", "level": "Expert" },
+          { "name": "Python", "level": "Advanced" },
+          { "name": "JavaScript", "level": "Advanced" },
+          { "name": "C++", "level": "Intermediate" },
+          { "name": "PHP", "level": "Intermediate" }
+        ]
+      },
+      {
+        "name": "Database",
+        "pinned": true,
+        "items": [
+          { "name": "MySQL", "level": "Advanced" },
+          { "name": "MongoDB", "level": "Intermediate" }
+        ]
+      },
+      {
+        "name": "Frontend",
+        "items": [
+          { "name": "HTML", "level": "Advanced" },
+          { "name": "CSS", "level": "Advanced" },
+          { "name": "React", "level": "Advanced" },
+          { "name": "Bootstrap", "level": "Intermediate" }
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          { "name": "Node.js", "level": "Intermediate" },
+          { "name": "Express.js", "level": "Intermediate" },
+          { "name": "REST API", "level": "Advanced" }
+        ]
+      },
+      {
+        "name": "AI",
+        "items": [
+          { "name": "TensorFlow", "level": "Advanced" },
+          { "name": "OpenCV", "level": "Advanced" },
+          { "name": "Scikit-learn", "level": "Intermediate" },
+          { "name": "Pandas", "level": "Advanced" },
+          { "name": "NumPy", "level": "Advanced" }
+        ]
+      },
+      {
+        "name": "Tools",
+        "items": [
+          { "name": "Git", "level": "Advanced" },
+          { "name": "GitHub", "level": "Advanced" },
+          { "name": "VS Code", "level": "Expert" },
+          { "name": "Postman", "level": "Intermediate" },
+          { "name": "Figma", "level": "Intermediate" },
+          { "name": "XAMPP", "level": "Intermediate" },
+          { "name": "ServiceNow", "level": "Advanced" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "sectionHeader": "Things I've Built",
+    "sectionDescription": "A collection of projects exploring machine learning, full stack architecture, and practical engineering solutions.",
+    "items": [
+      {
+        "type": "card",
+        "header": "RockGuard",
+        "pinned": true,
+        "tags": ["TensorFlow", "Python", "OpenCV", "Flask"],
+        "filterTags": ["ai-ml", "deep-learning", "python", "2026"],
+        "description": "Deep learning based rockfall prediction using multimodal environmental data fusion. Analyzes slope imagery, rainfall intensity, and seismic activity to forecast potential slope hazards.",
+        "photo": {
+          "shape": "rectangle",
+          "src": "assets/user/images/projects/rockguard.png"
+        },
+        "buttons": [
+          {
+            "icon": "git-branch",
+            "label": "Repository",
+            "href": "https://github.com/Ram-nishal/rockguard",
+            "trailingIcon": "external-link"
+          },
+          {
+            "icon": "rocket",
+            "label": "Live Demo",
+            "href": "https://example.com",
+            "trailingIcon": "external-link"
+          }
+        ]
+      },
+      {
+        "type": "card",
+        "header": "Detect AI Content",
+        "pinned": false,
+        "tags": ["TensorFlow", "Python", "OpenCV", "Flask"],
+        "filterTags": ["ai-ml", "deep-learning", "python"],
+        "description": "Deep learning based detection of AI-generated content using metadata analysis and linguistic feature inspection to verify text authenticity.",
+        "photo": {
+          "shape": "rectangle",
+          "src": ""
+        },
+        "buttons": [
+          {
+            "icon": "git-branch",
+            "label": "Repository",
+            "href": "https://github.com/Ram-nishal/ai-content-authenticity-detector-using-metadata",
+            "trailingIcon": "external-link"
+          },
+          {
+            "icon": "rocket",
+            "label": "Live Demo",
+            "href": "https://example.com",
+            "trailingIcon": "external-link"
+          }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "sectionTitle": "Experience",
+    "sectionHeader": "Professional Journey",
+    "sectionDescription": "My internships provided practical exposure to full stack development, web technologies, and artificial intelligence in production-oriented workflows.",
+    "items": [
+      {
+        "company": "SystemTron",
+        "role": "Web Development & Generative AI Intern",
+        "employmentType": "Internship",
+        "mode": "Remote",
+        "startDate": "2026-06",
+        "endDate": "2026-07",
+        "tags": ["HTML", "CSS", "JavaScript", "Java"],
+        "filterTags": ["web-dev", "generative-ai", "internship", "2026"],
+        "description": "Developed responsive web applications while gaining hands-on experience with Generative AI concepts, frontend development and software engineering best practices.",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "assets/user/certificates/systemtron.pdf",
+          "downloadUrl": "",
+          "fileName": "SystemTron_Certificate.pdf"
+        },
+        "website": {
+          "icon": "world",
+          "label": "Company site",
+          "href": "https://systemtron.in",
+          "trailingIcon": "external-link"
+        }
+      },
+      {
+        "company": "RepuNext",
+        "role": "Full Stack Development Intern",
+        "employmentType": "Internship",
+        "mode": "Remote",
+        "startDate": "2025-05",
+        "endDate": "2025-06",
+        "tags": ["PHP", "HTML", "CSS", "JavaScript", "MySQL", "XAMPP"],
+        "filterTags": ["full-stack", "database", "internship", "2025"],
+        "description": "Built a Library Management System using the LAMP stack while working with backend development, relational database design and responsive user interfaces.",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "assets/user/certificates/repunext.pdf",
+          "downloadUrl": "",
+          "fileName": "RepuNext_Certificate.pdf"
+        },
+        "website": {
+          "icon": "world",
+          "label": "Company site",
+          "href": "https://repunext.com",
+          "trailingIcon": "external-link"
+        }
+      },
+      {
+        "company": "Extazee Software",
+        "role": "Web Development Intern",
+        "employmentType": "Internship",
+        "mode": "Remote",
+        "startDate": "2025-12",
+        "endDate": "2025-12",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "filterTags": ["frontend", "internship", "2025"],
+        "description": "Worked on modern web development concepts including responsive layouts, reusable UI components and frontend development practices.",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "assets/user/certificates/extazee.pdf",
+          "downloadUrl": "",
+          "fileName": "Extazee_Certificate.pdf"
+        },
+        "website": {
+          "icon": "world",
+          "label": "Company site",
+          "href": "https://extazee.com",
+          "trailingIcon": "external-link"
+        }
+      }
+    ]
+  },
+  "education": {
+    "title": "EDUCATION",
+    "subtitle": "Academic Background",
+    "description": "Strong foundation in computer science, software engineering, and artificial intelligence.",
+    "items": [
+      {
+        "course": "Bachelor of Engineering - Computer Science and Engineering",
+        "institution": "R.M.K. Engineering College",
+        "board": "Autonomous Institution",
+        "duration": "2023 – 2027",
+        "location": "Chennai, Tamil Nadu",
+        "description": "Focused on software development, artificial intelligence, machine learning, database systems, and full stack web development."
+      },
+      {
+        "course": "Higher Secondary - Computer Science, Mathematics",
+        "institution": "Velammal Vidyalaya",
+        "board": "CBSE",
+        "duration": "2021 – 2023",
+        "location": "Chennai, Tamil Nadu",
+        "description": "Completed Higher Secondary education with Computer Science, Mathematics, and Physics."
+      },
+      {
+        "course": "Secondary School",
+        "institution": "Velammal Vidyalaya",
+        "board": "CBSE",
+        "duration": "2020 – 2021",
+        "location": "Chennai, Tamil Nadu",
+        "description": "Completed secondary education building strong fundamentals in mathematics and science."
+      }
+    ]
+  },
+  "certifications": {
+    "title": "CERTIFICATIONS",
+    "subtitle": "Professional Certifications",
+    "description": "Industry-recognized certifications validating technical knowledge across enterprise platforms, databases, and software engineering.",
+    "items": [
+      {
+        "name": "ServiceNow Certified System Administrator",
+        "issuer": "ServiceNow",
+        "level": "Professional Certification",
+        "issued": "Apr 2026",
+        "skills": ["ServiceNow", "Administration", "Workflow", "ITSM"],
+        "description": "Configuration, administration, and maintenance of ServiceNow instances, users, security, and workflows."
+      },
+      {
+        "name": "ServiceNow Certified Application Developer",
+        "issuer": "ServiceNow",
+        "level": "Professional Certification",
+        "issued": "Apr 2026",
+        "skills": ["ServiceNow", "Application Development", "JavaScript", "Flow Designer"],
+        "description": "Designing, developing, and deploying custom applications on ServiceNow using development best practices."
+      },
+      {
+        "name": "Database Management Systems",
+        "issuer": "NPTEL",
+        "level": "Elite",
+        "issued": "Apr 2026",
+        "skills": ["DBMS", "SQL", "Normalization", "Transactions"],
+        "description": "In-depth study of relational databases, SQL, normalization, transactions, and indexing."
+      },
+      {
+        "name": "Introduction to Internet of Things",
+        "issuer": "NPTEL",
+        "level": "Elite",
+        "issued": "May 2025",
+        "skills": ["IoT", "Sensors", "Networking", "Embedded Systems"],
+        "description": "IoT architecture, communication protocols, sensors, and embedded systems."
+      },
+      {
+        "name": "Demystifying Networking",
+        "issuer": "NPTEL",
+        "level": "Elite",
+        "issued": "Sep 2025",
+        "skills": ["Networking", "TCP/IP", "Routing", "DNS"],
+        "description": "Computer networking fundamentals including routing, switching, TCP/IP, DNS, and security."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's build something useful.",
+    "message": "I'm always open to discussing new projects, ideas, opportunities, internships, and ways to create something meaningful."
+  },
+  "social": {
+    "github": "github.com/Ram-nishal",
+    "linkedin": "linkedin.com"
+  },
+  "footer": {
+    "copyright": "© 2026 Ram Nishal M. All rights reserved.",
+    "madeWith": "Built with React & Vite"
+  }
+}

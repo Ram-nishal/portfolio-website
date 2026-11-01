@@ -1,0 +1,113 @@
+.skillsSection {
+  padding: 100px 24px;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+}
+
+.columnsContainer {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.column {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Category Card */
+.catCard {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.catCard:hover {
+  border-color: var(--border-accent);
+}
+
+.catHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.catTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.pinnedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-accent);
+  background: var(--surface-2);
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-accent);
+}
+
+/* Skill Pills */
+.pillGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skillPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 13px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: default;
+  user-select: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform var(--transition-fast);
+}
+
+.skillPill:hover,
+.skillPill:focus-visible {
+  background: var(--text-accent);
+  color: var(--surface-1);
+  border-color: var(--text-accent);
+  transform: scale(var(--hover-scale, 1.06));
+}
+
+.skillLevel {
+  display: inline-block;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: max-width 0.25s ease, opacity 0.2s ease 0.05s, margin-left 0.25s ease;
+}
+
+.skillPill:hover .skillLevel,
+.skillPill:focus-visible .skillLevel {
+  max-width: 120px;
+  opacity: 0.9;
+  margin-left: 6px;
+}
+
+.skillLevel::before {
+  content: '— ';
+}
