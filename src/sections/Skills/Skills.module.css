@@ -82,7 +82,8 @@
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform var(--transition-fast);
 }
 
-.skillPill:hover,
+/* Active and focus-visible states */
+.skillPill.active,
 .skillPill:focus-visible {
   background: var(--text-accent);
   color: var(--surface-1);
@@ -101,7 +102,7 @@
   transition: max-width 0.25s ease, opacity 0.2s ease 0.05s, margin-left 0.25s ease;
 }
 
-.skillPill:hover .skillLevel,
+.skillPill.active .skillLevel,
 .skillPill:focus-visible .skillLevel {
   max-width: 120px;
   opacity: 0.9;
