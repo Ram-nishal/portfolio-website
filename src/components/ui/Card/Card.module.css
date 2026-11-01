@@ -87,7 +87,7 @@
   stroke: var(--surface-1);
 }
 
-/* Variant: Project */
+/* Variant: Project (gentle 1.02 hover expansion) */
 .project {
   display: flex;
   flex-direction: column;
@@ -99,12 +99,12 @@
 
 .project:hover,
 .project:focus-within {
-  transform: scale(var(--hover-scale, 1.06));
+  transform: scale(1.02);
   z-index: 3;
   border-color: var(--border-accent);
 }
 
-/* Variant: Experience */
+/* Variant: Experience (gentle 1.02 hover expansion) */
 .experience {
   display: flex;
   flex-direction: column;
@@ -115,7 +115,7 @@
 
 .experience:hover,
 .experience:focus-within {
-  transform: scale(var(--hover-scale, 1.06));
+  transform: scale(1.02);
   z-index: 3;
   border-color: var(--border-accent);
 }

@@ -7,7 +7,7 @@ export function TagList({ tags = [], className = '' }) {
   return (
     <div className={`${styles.tagList} ${className}`}>
       {tags.map((tag, i) => (
-        <span key={i} className={styles.tag}>
+        <span key={i} className={styles.tag} tabIndex={0}>
           {tag}
         </span>
       ))}

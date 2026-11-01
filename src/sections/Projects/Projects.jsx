@@ -64,9 +64,12 @@ export function Projects({ projects = {} }) {
           </div>
         ))}
 
-        {/* Automatic Inverted Pyramid Rows (fractional width, centered) */}
+        {/* Automatic Inverted Pyramid Rows (fractional width, or full width if lone card) */}
         {autoRows.map((row, rIdx) => (
-          <div key={`auto-${rIdx}`} className={styles.automaticRow}>
+          <div
+            key={`auto-${rIdx}`}
+            className={`${styles.automaticRow} ${row.length === 1 ? styles.loneRow : ''}`}
+          >
             {row.map((project, pIdx) => (
               <ProjectCard key={project.header || project.title || pIdx} project={project} />
             ))}

@@ -7,7 +7,7 @@
 .tag {
   display: inline-flex;
   align-items: center;
-  padding: 5px 11px;
+  padding: 5px 12px;
   font-size: 0.8rem;
   font-weight: 500;
   border-radius: var(--radius-sm);
@@ -16,4 +16,15 @@
   border: 1px solid var(--border);
   user-select: none;
   line-height: 1.2;
+  cursor: default;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform var(--transition-fast);
+}
+
+/* Color switch effect on hover and keyboard focus */
+.tag:hover,
+.tag:focus-visible {
+  background: var(--text-accent);
+  color: var(--surface-1);
+  border-color: var(--text-accent);
+  transform: scale(var(--hover-scale, 1.06));
 }

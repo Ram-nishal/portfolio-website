@@ -59,8 +59,14 @@
   min-width: 0;
 }
 
+/* Lone card in an automatic row stretches edge-to-edge, matching a single pinned card */
+.loneRow > * {
+  flex: 1 1 100% !important;
+  max-width: 100%;
+}
+
 @media (max-width: 1024px) {
-  .automaticRow > * {
+  .automaticRow:not(.loneRow) > * {
     flex: 0 0 calc((100% - var(--project-gap)) / 2);
   }
 }
@@ -104,6 +110,15 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
   margin-top: auto;
-  padding-top: 10px;
+  padding-top: 14px;
+}
+
+.buttonRow > * {
+  flex-shrink: 0;
+}
+
+.mlAuto {
+  margin-left: auto;
 }

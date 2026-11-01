@@ -60,7 +60,7 @@ export function ProjectCard({ project = {} }) {
       {/* Row 2: Project Name in Accent Color */}
       <h3 className={styles.cardTitle}>{projectTitle}</h3>
 
-      {/* Row 3: Tech Tags */}
+      {/* Row 3: Tech Tags (Interactive color switch on hover) */}
       {tags.length > 0 && <TagList tags={tags} />}
 
       {/* Row 4: Justified Description */}
@@ -69,26 +69,23 @@ export function ProjectCard({ project = {} }) {
       {/* Row 5: Action Link Buttons */}
       {(repoBtn || demoBtn) && (
         <div className={styles.buttonRow}>
-          <div>
-            {repoBtn && (
-              <ButtonLink
-                icon={repoBtn.icon || 'git-branch'}
-                label={repoBtn.label || 'Repository'}
-                href={repoBtn.href}
-                trailingIcon={repoBtn.trailingIcon || 'external-link'}
-              />
-            )}
-          </div>
-          <div>
-            {demoBtn && (
-              <ButtonLink
-                icon={demoBtn.icon || 'rocket'}
-                label={demoBtn.label || 'Live Demo'}
-                href={demoBtn.href}
-                trailingIcon={demoBtn.trailingIcon || 'external-link'}
-              />
-            )}
-          </div>
+          {repoBtn && (
+            <ButtonLink
+              icon={repoBtn.icon || 'git-branch'}
+              label={repoBtn.label || 'Repository'}
+              href={repoBtn.href}
+              trailingIcon={repoBtn.trailingIcon || 'external-link'}
+            />
+          )}
+          {demoBtn && (
+            <ButtonLink
+              icon={demoBtn.icon || 'rocket'}
+              label={demoBtn.label || 'Live Demo'}
+              href={demoBtn.href}
+              trailingIcon={demoBtn.trailingIcon || 'external-link'}
+              className={!repoBtn ? styles.mlAuto : ''}
+            />
+          )}
         </div>
       )}
     </Card>
