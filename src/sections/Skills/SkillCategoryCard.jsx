@@ -7,33 +7,63 @@ export function SkillCategoryCard({ category, cardRef }) {
   const [activePill, setActivePill] = useState(null);
 
   const delayTimerRef = useRef(null);
-  const cooldownPillRef = useRef(null);
-  const lastMousePosRef = useRef({ x: 0, y: 0 });
+  const isHeldPillRef = useRef(null);
+  const anchorPosRef = useRef({ x: 0, y: 0 });
   const pillElementsRef = useRef(new Map());
   const initialTopsRef = useRef(new Map());
 
-  // Clean up any pending timer on unmount
+  // Listen for mouse movement to detect when a stationary mouse starts moving again
   useEffect(() => {
+    const handleGlobalMouseMove = (e) => {
+      if (!isHeldPillRef.current) return;
+
+      const dx = Math.abs(e.clientX - anchorPosRef.current.x);
+      const dy = Math.abs(e.clientY - anchorPosRef.current.y);
+
+      // Once the user moves their mouse away from the stationary anchor point
+      if (dx > 4 || dy > 4) {
+        const held = isHeldPillRef.current;
+        isHeldPillRef.current = null;
+
+        // Follow current rules: give a delay to reach the pill or another item
+        if (delayTimerRef.current) {
+          clearTimeout(delayTimerRef.current);
+        }
+        delayTimerRef.current = setTimeout(() => {
+          setActivePill((curr) => (curr === held ? null : curr));
+          delayTimerRef.current = null;
+        }, 500);
+      }
+    };
+
+    window.addEventListener('mousemove', handleGlobalMouseMove);
     return () => {
+      window.removeEventListener('mousemove', handleGlobalMouseMove);
       if (delayTimerRef.current) {
         clearTimeout(delayTimerRef.current);
       }
     };
   }, []);
 
-  const handleMouseEnter = (pillName, e) => {
-    // If this pill is on cooldown because it just returned under an unmoved mouse, ignore
-    if (cooldownPillRef.current === pillName) {
-      return;
-    }
-
-    // Cancel any pending delay on a previously jumped pill and return it immediately
+  const handleMouseEnter = (pillName) => {
+    // Cancel any pending collapse delay
     if (delayTimerRef.current) {
       clearTimeout(delayTimerRef.current);
       delayTimerRef.current = null;
     }
 
-    // Record the top offset before expansion
+    // If a previous jumped pill was held stationary, hovering another pill immediately
+    // ignores the delay and returns the previous pill to its original position
+    if (isHeldPillRef.current && isHeldPillRef.current !== pillName) {
+      isHeldPillRef.current = null;
+    }
+
+    // If entering the jumped pill itself on the new line, release the stationary lock
+    if (isHeldPillRef.current === pillName) {
+      isHeldPillRef.current = null;
+    }
+
+    // Record the pill's top offset before expansion
     const el = pillElementsRef.current.get(pillName);
     if (el) {
       initialTopsRef.current.set(pillName, el.offsetTop);
@@ -53,31 +83,17 @@ export function SkillCategoryCard({ category, cardRef }) {
     }
 
     if (hasJumped) {
-      // Pill wrapped to the next line: induce delay so it doesn't flicker/snap back instantly
+      // Pill expanded and wrapped to the next line:
+      // If the mouse stays stationary immediately after, hold it there indefinitely until movement!
+      isHeldPillRef.current = pillName;
       if (e) {
-        lastMousePosRef.current = { x: e.clientX, y: e.clientY };
+        anchorPosRef.current = { x: e.clientX, y: e.clientY };
       }
-
-      delayTimerRef.current = setTimeout(() => {
-        // Set cooldown on this pill until user moves mouse
-        cooldownPillRef.current = pillName;
-        setActivePill((curr) => (curr === pillName ? null : curr));
-        delayTimerRef.current = null;
-      }, 650);
+      // Do NOT set an auto-collapse timeout here; held until movement occurs
     } else {
-      // Normal mouse leave: collapse smoothly
+      // Normal mouse leave without jumping lines: collapse smoothly
+      isHeldPillRef.current = null;
       setActivePill((curr) => (curr === pillName ? null : curr));
-    }
-  };
-
-  const handleMouseMove = (e) => {
-    if (cooldownPillRef.current) {
-      const dx = Math.abs(e.clientX - lastMousePosRef.current.x);
-      const dy = Math.abs(e.clientY - lastMousePosRef.current.y);
-      // Once user moves mouse beyond threshold, lift the cooldown
-      if (dx > 4 || dy > 4) {
-        cooldownPillRef.current = null;
-      }
     }
   };
 
@@ -99,7 +115,7 @@ export function SkillCategoryCard({ category, cardRef }) {
         )}
       </div>
 
-      <div className={styles.pillGrid} onMouseMove={handleMouseMove}>
+      <div className={styles.pillGrid}>
         {items.map((item, idx) => {
           const itemName = typeof item === 'string' ? item : item.name;
           const itemLevel = typeof item === 'string' ? '' : item.level;
@@ -116,10 +132,13 @@ export function SkillCategoryCard({ category, cardRef }) {
               tabIndex={0}
               role="listitem"
               aria-label={`${itemName}${itemLevel ? ` - ${itemLevel}` : ''}`}
-              onMouseEnter={(e) => handleMouseEnter(itemName, e)}
+              onMouseEnter={() => handleMouseEnter(itemName)}
               onMouseLeave={(e) => handleMouseLeave(itemName, e)}
-              onFocus={() => setActivePill(itemName)}
-              onBlur={() => setActivePill((curr) => (curr === itemName ? null : curr))}
+              onFocus={() => handleMouseEnter(itemName)}
+              onBlur={() => {
+                isHeldPillRef.current = null;
+                setActivePill((curr) => (curr === itemName ? null : curr));
+              }}
             >
               <span className={styles.skillName}>{itemName}</span>
               {itemLevel && <span className={styles.skillLevel}>{itemLevel}</span>}
