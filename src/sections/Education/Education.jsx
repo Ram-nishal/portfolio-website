@@ -1,8 +1,33 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { SectionHeader } from '../../components/ui/SectionHeader/SectionHeader';
-import { Card } from '../../components/ui/Card/Card';
-import { Description } from '../../components/ui/Description/Description';
-import styles from '../Experience/Experience.module.css';
+import styles from './Education.module.css';
+
+function InstitutionLogo({ src, alt }) {
+  const [error, setError] = useState(false);
+
+  if (!src || error) {
+    // Derive 2–3-letter initials from institution name
+    const initials = alt
+      ? alt
+          .split(/\s+/)
+          .filter(Boolean)
+          .slice(0, 2)
+          .map((w) => w[0].toUpperCase())
+          .join('')
+      : '?';
+    return <div className={styles.logoPlaceholder}>{initials}</div>;
+  }
+
+  return (
+    <img
+      src={src}
+      alt={alt}
+      className={styles.logoImage}
+      onError={() => setError(true)}
+      loading="lazy"
+    />
+  );
+}
 
 export function Education({ education = {} }) {
   const items = education.items || [];
@@ -11,7 +36,7 @@ export function Education({ education = {} }) {
   const description = education.description || '';
 
   return (
-    <section id="education" className={styles.experienceSection}>
+    <section id="education" className={styles.educationSection}>
       <SectionHeader
         eyebrow={title}
         title={subtitle}
@@ -21,20 +46,44 @@ export function Education({ education = {} }) {
 
       <div className={styles.list}>
         {items.map((item, idx) => (
-          <Card key={idx} variant="experience">
-            <div className={styles.headerBlock}>
-              {/* Qualification in top accent title position */}
-              <h3 className={styles.companyName}>{item.course}</h3>
-              {/* Institution name in subtitle position */}
-              <div className={styles.roleTitle}>{item.institution}</div>
-              <div className={styles.metaRow}>
-                {item.duration && <span className={styles.dateRange}>{item.duration}</span>}
-                {item.location && <span className={styles.modeBadge}>{item.location}</span>}
-                {item.board && <span className={styles.typeBadge}>{item.board}</span>}
+          <div key={idx} className={styles.card} tabIndex={0}>
+            {/* Row 1: Course name — full width, accent colour */}
+            <h3 className={styles.courseName}>{item.course}</h3>
+
+            {/* Row 2: Left info + Right score/logo panel */}
+            <div className={styles.body}>
+              {/* Left column */}
+              <div className={styles.leftCol}>
+                <div className={styles.institutionName}>{item.institution}</div>
+
+                {/* Info pills: course level, duration, location, board */}
+                <div className={styles.pillRow}>
+                  {item.level && (
+                    <span className={`${styles.pill} ${styles.pillAccent}`}>
+                      {item.level}
+                    </span>
+                  )}
+                  {item.duration && (
+                    <span className={styles.pill}>{item.duration}</span>
+                  )}
+                  {item.location && (
+                    <span className={styles.pill}>{item.location}</span>
+                  )}
+                  {item.board && (
+                    <span className={styles.pill}>{item.board}</span>
+                  )}
+                </div>
+              </div>
+
+              {/* Right panel: score + optional institution logo */}
+              <div className={styles.rightPanel}>
+                {item.score && (
+                  <div className={styles.score}>{item.score}</div>
+                )}
+                <InstitutionLogo src={item.logo} alt={item.institution} />
               </div>
             </div>
-            {item.description && <Description text={item.description} />}
-          </Card>
+          </div>
         ))}
       </div>
     </section>

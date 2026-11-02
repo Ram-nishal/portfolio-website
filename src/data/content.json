@@ -296,27 +296,33 @@
     "items": [
       {
         "course": "Bachelor of Engineering - Computer Science and Engineering",
+        "level": "Undergraduate",
         "institution": "R.M.K. Engineering College",
         "board": "Autonomous Institution",
         "duration": "2023 – 2027",
         "location": "Chennai, Tamil Nadu",
-        "description": "Focused on software development, artificial intelligence, machine learning, database systems, and full stack web development."
+        "score": "CGPA : --",
+        "logo": ""
       },
       {
         "course": "Higher Secondary - Computer Science, Mathematics",
+        "level": "Higher Secondary",
         "institution": "Velammal Vidyalaya",
         "board": "CBSE",
         "duration": "2021 – 2023",
         "location": "Chennai, Tamil Nadu",
-        "description": "Completed Higher Secondary education with Computer Science, Mathematics, and Physics."
+        "score": "Percentage : --%",
+        "logo": ""
       },
       {
         "course": "Secondary School",
+        "level": "Secondary",
         "institution": "Velammal Vidyalaya",
         "board": "CBSE",
         "duration": "2020 – 2021",
         "location": "Chennai, Tamil Nadu",
-        "description": "Completed secondary education building strong fundamentals in mathematics and science."
+        "score": "Percentage : --%",
+        "logo": ""
       }
     ]
   },
