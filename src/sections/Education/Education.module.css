@@ -12,26 +12,27 @@
   overflow: visible;
 }
 
-/* ─── Card ─── */
+/* ─── Card wrapper ─── */
 .card {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 24px;
+  padding: 22px 24px;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--surface-1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
   transition: transform var(--transition-fast), border-color var(--transition-fast);
   overflow: visible;
 }
 
-.card:hover {
+.card:hover,
+.card:focus-within {
   transform: scale(1.02);
   border-color: var(--border-accent);
   z-index: 3;
 }
 
-/* ─── Row 1: Course name (full width) ─── */
+/* ─── Course name — spans full card width ─── */
 .courseName {
   font-size: 1.35rem;
   font-weight: 700;
@@ -40,22 +41,32 @@
   line-height: 1.25;
 }
 
-/* ─── Row 2: Main body — left column + right panel ─── */
-.body {
+/* ─── Outer body: left content (85%) | right logo (15%) ─── */
+.outerBody {
   display: flex;
   gap: 16px;
-  align-items: flex-start;
+  align-items: stretch;
 }
 
-/* Left: institution name + info pills */
-.leftCol {
-  flex: 1 1 0;
+/* Left 85% (or 100% when no logo) */
+.outerLeft {
+  flex: 85 1 0;
+  min-width: 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Inner info — 85% of outerLeft */
+.infoSection {
+  flex: 85 1 0;
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
+/* Row 1: Institution name */
 .institutionName {
   font-size: 1.05rem;
   font-weight: 500;
@@ -63,6 +74,7 @@
   line-height: 1.3;
 }
 
+/* Row 2: Pills */
 .pillRow {
   display: flex;
   flex-wrap: wrap;
@@ -80,87 +92,123 @@
   background: var(--surface-2);
   color: var(--text-secondary);
   user-select: none;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform var(--transition-fast);
   cursor: default;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    border-color 0.2s ease, transform var(--transition-fast);
 }
 
-.pill:hover {
+.pill:hover,
+.pill:focus-visible {
   background: var(--text-accent);
   color: var(--surface-1);
   border-color: var(--text-accent);
   transform: scale(var(--hover-scale, 1.06));
 }
 
-/* Accent variant for course-level pill */
 .pillAccent {
-  background: color-mix(in srgb, var(--text-accent) 15%, transparent);
+  background: color-mix(in srgb, var(--text-accent) 14%, transparent);
   color: var(--text-accent);
   border-color: var(--border-accent);
 }
 
-.pillAccent:hover {
+.pillAccent:hover,
+.pillAccent:focus-visible {
   background: var(--text-accent);
   color: var(--surface-1);
   border-color: var(--text-accent);
 }
 
-/* Right: Score / Marks + optional logo image */
-.rightPanel {
+/* Score column — inner right 15% of outerLeft */
+.scoreSection {
+  flex: 15 0 0;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: 10px;
-  flex-shrink: 0;
-  min-width: 90px;
-  max-width: 120px;
+  justify-content: center;
   text-align: center;
 }
 
 .score {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--text-secondary);
-  line-height: 1.3;
+  line-height: 1.4;
   white-space: nowrap;
 }
 
+/* Logo column — outer right 15%, only rendered when logo is provided */
+.logoCol {
+  flex: 15 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--border);
+  padding-left: 16px;
+}
+
 .logoImage {
-  width: 52px;
-  height: 52px;
+  width: 56px;
+  height: 56px;
   object-fit: contain;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--surface-2);
-  padding: 6px;
+  padding: 7px;
 }
 
-.logoPlaceholder {
-  width: 52px;
-  height: 52px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
-  background: var(--surface-2);
+/* ─── Action row (same pattern as Experience) ─── */
+/* Full width bottom row, only rendered when at least one link is present */
+.actionRow {
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--text-accent);
-  letter-spacing: 0.5px;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
 }
 
-@media (max-width: 600px) {
-  .body {
+.actionLeft {
+  display: flex;
+  align-items: center;
+}
+
+.actionRight {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 640px) {
+  .outerLeft {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .scoreSection {
+    justify-content: flex-start;
+  }
+
+  .outerBody {
     flex-direction: column;
   }
 
-  .rightPanel {
-    flex-direction: row;
-    max-width: 100%;
-    min-width: 0;
+  .logoCol {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-left: 0;
+    padding-top: 12px;
     justify-content: flex-start;
-    align-items: center;
-    gap: 12px;
+  }
+
+  .actionRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .actionRight {
+    margin-left: 0;
   }
 }

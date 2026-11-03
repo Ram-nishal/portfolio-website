@@ -302,7 +302,15 @@
         "duration": "2023 – 2027",
         "location": "Chennai, Tamil Nadu",
         "score": "CGPA : --",
-        "logo": ""
+        "logo": "",
+        "document": {
+          "icon": "certificate",
+          "label": "Marksheet",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "BE_CSE_Marksheet.pdf"
+        },
+        "website": "https://www.rmkec.ac.in"
       },
       {
         "course": "Higher Secondary - Computer Science, Mathematics",
@@ -312,7 +320,15 @@
         "duration": "2021 – 2023",
         "location": "Chennai, Tamil Nadu",
         "score": "Percentage : --%",
-        "logo": ""
+        "logo": "",
+        "document": {
+          "icon": "certificate",
+          "label": "Marksheet",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "Higher_Secondary_Marksheet.pdf"
+        },
+        "website": "https://velammalvidyalaya.in"
       },
       {
         "course": "Secondary School",
@@ -322,7 +338,15 @@
         "duration": "2020 – 2021",
         "location": "Chennai, Tamil Nadu",
         "score": "Percentage : --%",
-        "logo": ""
+        "logo": "",
+        "document": {
+          "icon": "certificate",
+          "label": "Marksheet",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "Secondary_School_Marksheet.pdf"
+        },
+        "website": "https://velammalvidyalaya.in"
       }
     ]
   },
