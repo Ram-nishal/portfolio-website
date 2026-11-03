@@ -49,6 +49,7 @@ function PortfolioApp() {
         footer={content.footer}
         personal={content.personal}
         social={content.social}
+        navigation={content.navigation}
       />
     </div>
   );

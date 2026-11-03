@@ -1,12 +1,19 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { SectionHeader } from '../../components/ui/SectionHeader/SectionHeader';
 import { FilterBar } from '../../components/filter/FilterBar';
 import { CertificationCard } from './CertificationCard';
 import { useFilter } from '../../hooks/useFilter';
-import { distributePinnedRows, distributeRemainingRows } from './useCertificationsLayout';
+import {
+  distributePinnedRows,
+  distributeRemainingRows,
+  useResponsiveCertCols,
+} from './useCertificationsLayout';
 import styles from './Certifications.module.css';
 
 export function Certifications({ certifications = {} }) {
+  const sectionRef = useRef(null);
+  const maxCols = useResponsiveCertCols(sectionRef, 3);
+
   const title = certifications.title || 'CERTIFICATIONS';
   const subtitle = certifications.subtitle || 'Professional Certifications';
   const description = certifications.description || '';
@@ -21,9 +28,9 @@ export function Certifications({ certifications = {} }) {
   const unpinnedCards = filteredItems.filter((c) => !c.pinned);
   const remainingCards = [...excessPinned, ...unpinnedCards];
 
-  // Distribute into rows according to layout rules
-  const pinnedTemplates = distributePinnedRows(pinnedCards.length);
-  const remainingTemplates = distributeRemainingRows(remainingCards.length, 3);
+  // Distribute into rows dynamically based on maxCols (3 -> 2 -> 1)
+  const pinnedTemplates = distributePinnedRows(pinnedCards.length, maxCols);
+  const remainingTemplates = distributeRemainingRows(remainingCards.length, maxCols);
 
   // Helper to slice a card list into row arrays given template counts
   const makeRows = (list, templates) => {
@@ -40,7 +47,12 @@ export function Certifications({ certifications = {} }) {
   const remainingRows = makeRows(remainingCards, remainingTemplates);
 
   return (
-    <section id="certifications" className={styles.certificationsSection}>
+    <section
+      id="certifications"
+      ref={sectionRef}
+      className={styles.certificationsSection}
+      style={{ '--cert-cols': maxCols }}
+    >
       <SectionHeader
         eyebrow={title}
         title={subtitle}
@@ -71,7 +83,7 @@ export function Certifications({ certifications = {} }) {
         </div>
       )}
 
-      {/* ─── 2. Remaining Cards Section (Inverted Pyramid, fixed 1/3 width, centered) ─── */}
+      {/* ─── 2. Remaining Cards Section (Inverted Pyramid, fixed 1/maxCols width, centered) ─── */}
       {remainingRows.length > 0 && (
         <div className={styles.sectionBlock} aria-label="Certifications">
           {remainingRows.map((row, rIdx) => (

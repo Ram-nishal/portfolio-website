@@ -456,10 +456,18 @@
     "heading": "Let's build something useful.",
     "message": "I'm always open to discussing new projects, ideas, opportunities, internships, and ways to create something meaningful."
   },
-  "social": {
-    "github": "github.com/Ram-nishal",
-    "linkedin": "linkedin.com"
-  },
+  "social": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/Ram-nishal",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com",
+      "icon": "linkedin"
+    }
+  ],
   "footer": {
     "copyright": "© 2026 Ram Nishal M. All rights reserved.",
     "madeWith": "Built with React & Vite"

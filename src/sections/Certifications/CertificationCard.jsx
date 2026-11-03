@@ -10,13 +10,15 @@ function CertImage({ src, alt }) {
   if (!src || hasError) return null;
 
   return (
-    <img
-      src={src}
-      alt={alt}
-      className={styles.certLogo}
-      onError={() => setHasError(true)}
-      loading="lazy"
-    />
+    <div className={styles.imageContainer}>
+      <img
+        src={src}
+        alt={alt}
+        className={styles.certLogo}
+        onError={() => setHasError(true)}
+        loading="lazy"
+      />
+    </div>
   );
 }
 
@@ -42,14 +44,14 @@ export function CertificationCard({ cert = {} }) {
   const certName = name || title || 'Certificate';
   const certImage = image || logo;
 
-  // Build tags for Row 1-3: level/issued + skills/tags
+  // Build tags for 2nd Row: level/issued + skills/tags
   const allTags = [
     ...(level ? [level] : []),
     ...(issued ? [issued] : []),
     ...(tags.length > 0 ? tags : skills),
   ];
 
-  // Resolve document / certificate link for Row 3 Left
+  // Resolve document / certificate link for 4th Row Left
   const docData = document || (certificate ? {
     icon: 'certificate',
     label: 'Certificate',
@@ -58,7 +60,7 @@ export function CertificationCard({ cert = {} }) {
     fileName: `${certName.replace(/\s+/g, '_')}_Certificate.pdf`,
   } : null);
 
-  // Resolve website / credential link for Row 3 Right
+  // Resolve website / credential link for 4th Row Right
   const rawSite = website || credential;
   const siteData = rawSite ? (
     typeof rawSite === 'string' ? {
@@ -75,7 +77,10 @@ export function CertificationCard({ cert = {} }) {
   const hasActions = hasValidDoc || hasValidSite;
 
   return (
-    <div className={styles.card} tabIndex={0}>
+    <div
+      className={`${styles.card} ${pinned ? styles.cardPinned : ''}`}
+      tabIndex={0}
+    >
       {/* Pinned Bookmark Ribbon */}
       {pinned && (
         <div className={styles.pinnedRibbon} title="Pinned Certification">
@@ -84,21 +89,23 @@ export function CertificationCard({ cert = {} }) {
         </div>
       )}
 
-      {/* ─── Row 1: Header Area (85:15 if image present, else 100%) ─── */}
-      <div className={styles.headerRow}>
-        {/* Left Column (divided into 3 rows) */}
+      {/* ─── 1st Row: Certificate Name ─── */}
+      <div className={styles.titleRow}>
+        <h3 className={styles.certName}>{certName}</h3>
+      </div>
+
+      {/* ─── 2nd Row: Issuing Institution / Tag Pills / Image ─── */}
+      <div className={styles.metaRow}>
+        {/* Left Column: Institution & Tags */}
         <div
-          className={`${styles.headerLeft} ${
-            hasImage ? styles.headerLeftWithImage : styles.headerLeftFull
+          className={`${styles.metaLeft} ${
+            hasImage ? styles.metaLeftWithImage : styles.metaLeftFull
           }`}
         >
-          {/* Row 1-1: Certificate name */}
-          <h3 className={styles.certName}>{certName}</h3>
-
-          {/* Row 1-2: Issuing institution */}
+          {/* Issuing institution */}
           {issuer && <div className={styles.issuer}>{issuer}</div>}
 
-          {/* Row 1-3: Tag pills */}
+          {/* Tag pills */}
           {allTags.length > 0 && (
             <div className={styles.tagRow}>
               <TagList tags={allTags} />
@@ -106,25 +113,25 @@ export function CertificationCard({ cert = {} }) {
           )}
         </div>
 
-        {/* Right Column: Image (15% ratio, rendered only if image is present) */}
+        {/* Right Column: Image (rendered only if image is present) */}
         {hasImage && (
-          <div className={styles.headerRight}>
+          <div className={styles.metaRight}>
             <CertImage src={certImage} alt={issuer || certName} />
           </div>
         )}
       </div>
 
-      {/* ─── Row 2: Description (only rendered if present) ─── */}
+      {/* ─── 3rd Row: Description (justified align, only rendered if any) ─── */}
       {description && (
         <div className={styles.descriptionRow}>
           <p className={styles.descriptionText}>{description}</p>
         </div>
       )}
 
-      {/* ─── Row 3: Actions (only rendered if any link exists) ─── */}
+      {/* ─── 4th Row: Links (only rendered if any link exists) ─── */}
       {hasActions && (
         <div className={styles.actionRow}>
-          {/* Left corner: Certificate Button Group */}
+          {/* Left corner: Certificate Button Group (only render if any) */}
           <div className={styles.actionLeft}>
             {hasValidDoc && (
               <DocumentButtonGroup
@@ -137,7 +144,7 @@ export function CertificationCard({ cert = {} }) {
             )}
           </div>
 
-          {/* Right corner: Website Button Link */}
+          {/* Right corner: Website Button Link (only render if any) */}
           <div className={styles.actionRight}>
             {hasValidSite && (
               <ButtonLink
