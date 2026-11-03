@@ -1,4 +1,4 @@
-{
+﻿{
   "website": {
     "title": "Ram Nishal M | Portfolio",
     "description": "Portfolio of Ram Nishal M - AI Developer, Full Stack Developer and Java Developer.",
@@ -72,7 +72,7 @@
   "about": {
     "sectionTitle": "About Me",
     "sectionHeader": "Who I Am",
-    "sectionDescription": "Computer Science undergrad at R.M.K. Engineering College, building toward a career at the intersection of full stack development and applied AI. I like turning ideas into working software — from rockfall prediction models to everyday web apps — and building modern user experiences.",
+    "sectionDescription": "Computer Science undergrad at R.M.K. Engineering College, building toward a career at the intersection of full stack development and applied AI. I like turning ideas into working software ΓÇö from rockfall prediction models to everyday web apps ΓÇö and building modern user experiences.",
     "stats": [
       { "value": 15, "suffix": "+", "label": "Projects" },
       { "value": 8, "suffix": "+", "label": "Certifications" },
@@ -299,7 +299,7 @@
         "level": "Undergraduate",
         "institution": "R.M.K. Engineering College",
         "board": "Autonomous Institution",
-        "duration": "2023 – 2027",
+        "duration": "2023 ΓÇô 2027",
         "location": "Chennai, Tamil Nadu",
         "score": "CGPA : --",
         "logo": "",
@@ -317,7 +317,7 @@
         "level": "Higher Secondary",
         "institution": "Velammal Vidyalaya",
         "board": "CBSE",
-        "duration": "2021 – 2023",
+        "duration": "2021 ΓÇô 2023",
         "location": "Chennai, Tamil Nadu",
         "score": "Percentage : --%",
         "logo": "",
@@ -335,7 +335,7 @@
         "level": "Secondary",
         "institution": "Velammal Vidyalaya",
         "board": "CBSE",
-        "duration": "2020 – 2021",
+        "duration": "2020 ΓÇô 2021",
         "location": "Chennai, Tamil Nadu",
         "score": "Percentage : --%",
         "logo": "",
@@ -469,7 +469,7 @@
     }
   ],
   "footer": {
-    "copyright": "© 2026 Ram Nishal M. All rights reserved.",
+    "copyright": "┬⌐ 2026 Ram Nishal M. All rights reserved.",
     "madeWith": "Built with React & Vite"
   }
 }

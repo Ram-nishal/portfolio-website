@@ -1,7 +1,6 @@
 import React from 'react';
 import { RoleRotator } from './RoleRotator';
 import { ScrollCue } from './ScrollCue';
-import { PhotoCard } from '../../components/ui/PhotoCard/PhotoCard';
 import { ButtonLink } from '../../components/ui/ButtonLink/ButtonLink';
 import { DocumentButtonGroup } from '../../components/ui/DocumentButtonGroup/DocumentButtonGroup';
 import styles from './Hero.module.css';
@@ -16,9 +15,12 @@ export function Hero({ hero = {}, personal = {} }) {
   const cv = hero.cv;
   const buttons = hero.buttons || [{ label: 'Contact Me', href: '#footer' }];
 
+  // Only render the photo column when a real image src is provided
+  const hasPhoto = Boolean(photo.src && photo.src.trim() !== '');
+
   return (
     <section id="hero" className={styles.heroSection}>
-      <div className={styles.container}>
+      <div className={`${styles.container} ${!hasPhoto ? styles.containerNoPhoto : ''}`}>
         {/* Left Column: Text & Actions */}
         <div className={styles.textCol}>
           <div className={styles.greeting}>{greeting}</div>
@@ -61,18 +63,19 @@ export function Hero({ hero = {}, personal = {} }) {
           </div>
         </div>
 
-        {/* Right Column: Photo with Accent Ring */}
-        <div className={styles.photoCol}>
-          <div className={styles.photoWrapper}>
-            <PhotoCard
-              src={photo.src}
-              alt={name}
-              shape={photo.shape || 'circle'}
-              fallbackText={name}
-              style={{ width: '100%', height: '100%' }}
-            />
+        {/* Right Column: Photo with Accent Ring — only rendered when image exists */}
+        {hasPhoto && (
+          <div className={styles.photoCol}>
+            <div className={styles.photoWrapper}>
+              <img
+                src={photo.src}
+                alt={name}
+                className={styles.heroPhoto}
+                loading="eager"
+              />
+            </div>
           </div>
-        </div>
+        )}
       </div>
 
       <ScrollCue targetId="about" />
