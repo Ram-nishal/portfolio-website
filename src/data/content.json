@@ -360,40 +360,95 @@
         "issuer": "ServiceNow",
         "level": "Professional Certification",
         "issued": "Apr 2026",
+        "pinned": true,
+        "image": "assets/user/certificates/servicenow.svg",
         "skills": ["ServiceNow", "Administration", "Workflow", "ITSM"],
-        "description": "Configuration, administration, and maintenance of ServiceNow instances, users, security, and workflows."
+        "filterTags": ["servicenow", "cloud", "2026"],
+        "description": "Configuration, administration, and maintenance of ServiceNow instances, users, security, and workflows.",
+        "website": "https://www.servicenow.com",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "ServiceNow_CSA_Certificate.pdf"
+        }
       },
       {
         "name": "ServiceNow Certified Application Developer",
         "issuer": "ServiceNow",
         "level": "Professional Certification",
         "issued": "Apr 2026",
+        "pinned": true,
+        "image": "assets/user/certificates/servicenow.svg",
         "skills": ["ServiceNow", "Application Development", "JavaScript", "Flow Designer"],
-        "description": "Designing, developing, and deploying custom applications on ServiceNow using development best practices."
+        "filterTags": ["servicenow", "cloud", "2026"],
+        "description": "Designing, developing, and deploying custom applications on ServiceNow using development best practices.",
+        "website": "https://www.servicenow.com",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "ServiceNow_CAD_Certificate.pdf"
+        }
       },
       {
         "name": "Database Management Systems",
         "issuer": "NPTEL",
         "level": "Elite",
         "issued": "Apr 2026",
+        "pinned": false,
+        "image": "",
         "skills": ["DBMS", "SQL", "Normalization", "Transactions"],
-        "description": "In-depth study of relational databases, SQL, normalization, transactions, and indexing."
+        "filterTags": ["database", "sql", "2026"],
+        "description": "In-depth study of relational databases, SQL, normalization, transactions, and indexing.",
+        "website": "https://nptel.ac.in",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "NPTEL_DBMS_Certificate.pdf"
+        }
       },
       {
         "name": "Introduction to Internet of Things",
         "issuer": "NPTEL",
         "level": "Elite",
         "issued": "May 2025",
+        "pinned": false,
+        "image": "",
         "skills": ["IoT", "Sensors", "Networking", "Embedded Systems"],
-        "description": "IoT architecture, communication protocols, sensors, and embedded systems."
+        "filterTags": ["iot", "networking", "2025"],
+        "description": "IoT architecture, communication protocols, sensors, and embedded systems.",
+        "website": "https://nptel.ac.in",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "NPTEL_IoT_Certificate.pdf"
+        }
       },
       {
         "name": "Demystifying Networking",
         "issuer": "NPTEL",
         "level": "Elite",
         "issued": "Sep 2025",
+        "pinned": false,
+        "image": "",
         "skills": ["Networking", "TCP/IP", "Routing", "DNS"],
-        "description": "Computer networking fundamentals including routing, switching, TCP/IP, DNS, and security."
+        "filterTags": ["networking", "2025"],
+        "description": "Computer networking fundamentals including routing, switching, TCP/IP, DNS, and security.",
+        "website": "https://nptel.ac.in",
+        "document": {
+          "icon": "certificate",
+          "label": "Certificate",
+          "url": "",
+          "downloadUrl": "",
+          "fileName": "NPTEL_Networking_Certificate.pdf"
+        }
       }
     ]
   },

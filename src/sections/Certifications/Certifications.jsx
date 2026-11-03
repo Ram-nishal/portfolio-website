@@ -1,18 +1,46 @@
 import React from 'react';
 import { SectionHeader } from '../../components/ui/SectionHeader/SectionHeader';
-import { Card } from '../../components/ui/Card/Card';
-import { TagList } from '../../components/ui/TagList/TagList';
-import { Description } from '../../components/ui/Description/Description';
-import styles from '../Experience/Experience.module.css';
+import { FilterBar } from '../../components/filter/FilterBar';
+import { CertificationCard } from './CertificationCard';
+import { useFilter } from '../../hooks/useFilter';
+import { distributePinnedRows, distributeRemainingRows } from './useCertificationsLayout';
+import styles from './Certifications.module.css';
 
 export function Certifications({ certifications = {} }) {
-  const items = certifications.items || [];
   const title = certifications.title || 'CERTIFICATIONS';
   const subtitle = certifications.subtitle || 'Professional Certifications';
   const description = certifications.description || '';
+  const items = certifications.items || [];
+
+  const { activeTag, toggleTag, availableTags, filteredItems } = useFilter(items);
+
+  // Separate pinned (max 6) from remaining cards
+  const allPinned = filteredItems.filter((c) => Boolean(c.pinned));
+  const pinnedCards = allPinned.slice(0, 6);
+  const excessPinned = allPinned.slice(6);
+  const unpinnedCards = filteredItems.filter((c) => !c.pinned);
+  const remainingCards = [...excessPinned, ...unpinnedCards];
+
+  // Distribute into rows according to layout rules
+  const pinnedTemplates = distributePinnedRows(pinnedCards.length);
+  const remainingTemplates = distributeRemainingRows(remainingCards.length, 3);
+
+  // Helper to slice a card list into row arrays given template counts
+  const makeRows = (list, templates) => {
+    const rows = [];
+    let idx = 0;
+    templates.forEach((count) => {
+      rows.push(list.slice(idx, idx + count));
+      idx += count;
+    });
+    return rows;
+  };
+
+  const pinnedRows = makeRows(pinnedCards, pinnedTemplates);
+  const remainingRows = makeRows(remainingCards, remainingTemplates);
 
   return (
-    <section id="certifications" className={styles.experienceSection}>
+    <section id="certifications" className={styles.certificationsSection}>
       <SectionHeader
         eyebrow={title}
         title={subtitle}
@@ -20,22 +48,44 @@ export function Certifications({ certifications = {} }) {
         align="left"
       />
 
-      <div className={styles.list}>
-        {items.map((cert, idx) => (
-          <Card key={idx} variant="experience">
-            <div className={styles.headerBlock}>
-              <h3 className={styles.companyName}>{cert.name}</h3>
-              <div className={styles.roleTitle}>{cert.issuer}</div>
-              <div className={styles.metaRow}>
-                {cert.issued && <span className={styles.dateRange}>{cert.issued}</span>}
-                {cert.level && <span className={styles.typeBadge}>{cert.level}</span>}
-              </div>
+      {/* Filter Bar (if tags present) */}
+      <FilterBar
+        tags={availableTags}
+        activeTag={activeTag}
+        onSelectTag={toggleTag}
+      />
+
+      {/* ─── 1. Pinned Cards Section (max 6, dynamically distributed) ─── */}
+      {pinnedRows.length > 0 && (
+        <div className={styles.sectionBlock} aria-label="Pinned Certifications">
+          {pinnedRows.map((row, rIdx) => (
+            <div key={`pinned-row-${rIdx}`} className={styles.pinnedRow}>
+              {row.map((cert, cIdx) => (
+                <CertificationCard
+                  key={cert.name || cert.title || `pinned-${rIdx}-${cIdx}`}
+                  cert={cert}
+                />
+              ))}
             </div>
-            {cert.skills && cert.skills.length > 0 && <TagList tags={cert.skills} />}
-            {cert.description && <Description text={cert.description} />}
-          </Card>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
+
+      {/* ─── 2. Remaining Cards Section (Inverted Pyramid, fixed 1/3 width, centered) ─── */}
+      {remainingRows.length > 0 && (
+        <div className={styles.sectionBlock} aria-label="Certifications">
+          {remainingRows.map((row, rIdx) => (
+            <div key={`remaining-row-${rIdx}`} className={styles.remainingRow}>
+              {row.map((cert, cIdx) => (
+                <CertificationCard
+                  key={cert.name || cert.title || `remaining-${rIdx}-${cIdx}`}
+                  cert={cert}
+                />
+              ))}
+            </div>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

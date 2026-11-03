@@ -1,0 +1,251 @@
+.certificationsSection {
+  --cert-gap: 20px;
+  --cert-cols: 3;
+  padding: 100px 24px;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  overflow: visible;
+}
+
+@media (max-width: 960px) {
+  .certificationsSection {
+    --cert-cols: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .certificationsSection {
+    --cert-cols: 1;
+  }
+}
+
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--cert-gap);
+  width: 100%;
+  overflow: visible;
+}
+
+.sectionBlock + .sectionBlock {
+  margin-top: 28px;
+}
+
+/* ─── Pinned Rows ─── */
+/* Card Width = Available Row Width / Actual Number of Cards in Row */
+.pinnedRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--cert-gap);
+  width: 100%;
+  overflow: visible;
+}
+
+.pinnedRow > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  .pinnedRow {
+    flex-direction: column;
+  }
+}
+
+/* ─── Remaining Rows (Inverted Pyramid) ─── */
+/* Card Width = Available Row Width / 3 (consistent fixed fraction) */
+.remainingRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--cert-gap);
+  width: 100%;
+  overflow: visible;
+}
+
+.remainingRow > * {
+  flex: 0 0 calc((100% - (var(--cert-cols) - 1) * var(--cert-gap)) / var(--cert-cols));
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .remainingRow > * {
+    flex: 0 0 calc((100% - var(--cert-gap)) / 2);
+  }
+}
+
+@media (max-width: 640px) {
+  .remainingRow {
+    flex-direction: column;
+  }
+  .remainingRow > * {
+    flex: 1 1 100%;
+  }
+}
+
+/* ─── Card ─── */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  padding: 24px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  box-sizing: border-box;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+  overflow: visible;
+}
+
+.card:hover,
+.card:focus-within {
+  transform: scale(1.02);
+  border-color: var(--border-accent);
+  z-index: 3;
+}
+
+/* Pinned Bookmark Ribbon */
+.pinnedRibbon {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  background: var(--text-accent);
+  color: var(--surface-1);
+  padding: 6px 10px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  z-index: 4;
+}
+
+/* ─── Row 1: Header Area (85:15 when image present) ─── */
+.headerRow {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+}
+
+/* Left column of Row 1 (divided into 3 rows) */
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.headerLeftWithImage {
+  flex: 85 1 0;
+}
+
+.headerLeftFull {
+  flex: 1 1 100%;
+}
+
+/* Row 1-1: Certificate Name */
+.certName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-accent);
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* Row 1-2: Issuing Institution */
+.issuer {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1.3;
+}
+
+/* Row 1-3: Tag Pills */
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+/* Right column of Row 1: Image (15% ratio) */
+.headerRight {
+  flex: 15 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--border);
+  padding-left: 14px;
+}
+
+.certLogo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 6px;
+}
+
+/* ─── Row 2: Description (rendered only if present) ─── */
+.descriptionRow {
+  margin: 0;
+}
+
+.descriptionText {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ─── Row 3: Actions Row (rendered only if any link exists) ─── */
+.actionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.actionLeft {
+  display: flex;
+  align-items: center;
+}
+
+.actionRight {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+/* ─── Responsive adjustments ─── */
+@media (max-width: 600px) {
+  .headerRow {
+    flex-direction: column;
+  }
+
+  .headerRight {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-left: 0;
+    padding-top: 10px;
+    justify-content: flex-start;
+  }
+
+  .actionRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .actionRight {
+    margin-left: 0;
+  }
+}
