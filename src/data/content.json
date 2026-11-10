@@ -74,9 +74,9 @@
     "sectionHeader": "Who I Am",
     "sectionDescription": "Computer Science undergrad at R.M.K. Engineering College, building toward a career at the intersection of full stack development and applied AI. I like turning ideas into working software ΓÇö from rockfall prediction models to everyday web apps ΓÇö and building modern user experiences.",
     "stats": [
-      { "value": 15, "suffix": "+", "label": "Projects" },
-      { "value": 8, "suffix": "+", "label": "Certifications" },
-      { "value": 3, "suffix": "", "label": "Internships" },
+      { "value": 3, "suffix": "", "label": "Projects" },
+      { "value": 25, "suffix": "+", "label": "Certifications" },
+      { "value": 3, "suffix": "+", "label": "Internships" },
       { "value": 2, "suffix": "", "label": "Research Works" }
     ],
     "highlights": [

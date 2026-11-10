@@ -1,12 +1,53 @@
-.filterBar {
+.filterWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.scrollArea {
   display: flex;
   align-items: center;
   gap: 8px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 2px;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Subtle, clean scrollbar */
+.scrollArea::-webkit-scrollbar {
+  height: 4px;
+}
+
+.scrollArea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollArea::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+.scrollArea::-webkit-scrollbar-thumb:hover {
+  background: var(--border-accent);
+}
+
+/* Expanded state: wraps into multiple rows */
+.scrollAreaExpanded {
   flex-wrap: wrap;
-  margin-bottom: 24px;
+  overflow-x: visible;
+  overflow-y: visible;
 }
 
 .chip {
+  flex-shrink: 0;
   padding: 6px 14px;
   font-size: 0.82rem;
   font-weight: 500;
@@ -17,6 +58,7 @@
   cursor: pointer;
   transition: all var(--transition-fast);
   text-transform: capitalize;
+  white-space: nowrap;
 }
 
 .chip:hover {
@@ -34,4 +76,44 @@
 
 .active:hover {
   color: var(--surface-1);
+}
+
+/* Dropdown / Expand Toggle Button in the right-hand corner */
+.toggleButton {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  margin-top: 3px;
+}
+
+.toggleButton:hover {
+  color: var(--text-accent);
+  border-color: var(--border-accent);
+  transform: scale(1.08);
+}
+
+.toggleButtonExpanded {
+  background: var(--surface-2);
+  color: var(--text-accent);
+  border-color: var(--border-accent);
+}
+
+.chevronIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.chevronExpanded {
+  transform: rotate(180deg);
 }
