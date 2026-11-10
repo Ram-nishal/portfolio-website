@@ -41,7 +41,7 @@ export function distributePinnedRows(count, maxCols = 3) {
  */
 export function distributeRemainingRows(N, maxCols = 3) {
   if (N <= 0) return [];
-  const effectiveMax = Math.max(1, maxCols);
+  const effectiveMax = Math.max(1, Math.min(3, maxCols));
 
   if (effectiveMax === 1 || N === 1) {
     return Array(N).fill(1);
@@ -64,7 +64,7 @@ export function distributeRemainingRows(N, maxCols = 3) {
     return [...Array(q).fill(2), 1];
   }
 
-  // For effectiveMax >= 3:
+  // For effectiveMax === 3:
   if (r >= 2) {
     return [...Array(q).fill(effectiveMax), r];
   }
@@ -75,11 +75,11 @@ export function distributeRemainingRows(N, maxCols = 3) {
 }
 
 /**
- * Hook to dynamically calculate max cards per row (from 3 down to a minimum of 1)
+ * Hook to dynamically calculate max cards per row (capped at 3, down to a minimum of 1)
  * based on container / window resize.
  */
 export function useResponsiveCertCols(containerRef, defaultMax = 3) {
-  const [maxCols, setMaxCols] = useState(defaultMax);
+  const [maxCols, setMaxCols] = useState(() => Math.min(3, Math.max(1, defaultMax)));
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -99,7 +99,7 @@ export function useResponsiveCertCols(containerRef, defaultMax = 3) {
     };
 
     const handleResize = () => {
-      setMaxCols(computeCols());
+      setMaxCols(Math.min(3, computeCols()));
     };
 
     handleResize();
@@ -119,5 +119,5 @@ export function useResponsiveCertCols(containerRef, defaultMax = 3) {
     };
   }, [containerRef]);
 
-  return maxCols;
+  return Math.min(3, maxCols);
 }

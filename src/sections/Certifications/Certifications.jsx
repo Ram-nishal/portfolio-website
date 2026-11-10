@@ -12,7 +12,8 @@ import styles from './Certifications.module.css';
 
 export function Certifications({ certifications = {} }) {
   const sectionRef = useRef(null);
-  const maxCols = useResponsiveCertCols(sectionRef, 3);
+  const rawMaxCols = useResponsiveCertCols(sectionRef, 3);
+  const maxCols = Math.min(3, Math.max(1, rawMaxCols));
 
   const title = certifications.title || 'CERTIFICATIONS';
   const subtitle = certifications.subtitle || 'Professional Certifications';

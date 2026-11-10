@@ -121,14 +121,7 @@ export function CertificationCard({ cert = {} }) {
         )}
       </div>
 
-      {/* ─── 3rd Row: Description (justified align, only rendered if any) ─── */}
-      {description && (
-        <div className={styles.descriptionRow}>
-          <p className={styles.descriptionText}>{description}</p>
-        </div>
-      )}
-
-      {/* ─── 4th Row: Links (only rendered if any link exists) ─── */}
+      {/* ─── 3rd Row: Links (only rendered if any link exists) ─── */}
       {hasActions && (
         <div className={styles.actionRow}>
           {/* Left corner: Certificate Button Group (only render if any) */}

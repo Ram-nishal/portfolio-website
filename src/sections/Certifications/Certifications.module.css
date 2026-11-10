@@ -65,6 +65,7 @@
 
 .remainingRow > * {
   flex: 0 0 calc((100% - (var(--cert-cols) - 1) * var(--cert-gap)) / var(--cert-cols));
+  max-width: calc((100% - (var(--cert-cols) - 1) * var(--cert-gap)) / var(--cert-cols));
   min-width: 0;
 }
 
