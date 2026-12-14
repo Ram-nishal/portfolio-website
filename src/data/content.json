@@ -15,8 +15,7 @@
     "shortName": "RNM",
     "roles": [
       "Full Stack Developer",
-      "Java Developer",
-      "ServiceNow Developer"
+      "Java Developer"
     ],
     "location": "Chennai, Tamil Nadu, India",
     "email": "ramnishal66@gmail.com",
@@ -40,8 +39,7 @@
     "name": "Ram Nishal M",
     "roles": [
       "Full Stack Developer",
-      "Java Developer",
-      "ServiceNow Developer"
+      "Java Developer"
     ],
     "description": "Computer Science student passionate about AI, Full Stack Development, and building modern web applications that solve real-world problems.",
     "photo": {
@@ -72,7 +70,7 @@
   "about": {
     "sectionTitle": "About Me",
     "sectionHeader": "Who I Am",
-    "sectionDescription": "Computer Science undergrad at R.M.K. Engineering College, building toward a career at the intersection of full stack development and applied AI. I like turning ideas into working software ΓÇö from rockfall prediction models to everyday web apps ΓÇö and building modern user experiences.",
+    "sectionDescription": "Computer Science undergrad at St. Joseph's College of Engineering, building toward a career at the intersection of full stack development and applied AI.",
     "stats": [
       { "value": 3, "suffix": "", "label": "Projects" },
       { "value": 25, "suffix": "+", "label": "Certifications" },
@@ -95,58 +93,55 @@
         "name": "Programming",
         "pinned": true,
         "items": [
-          { "name": "Java", "level": "Expert" },
-          { "name": "Python", "level": "Advanced" },
-          { "name": "JavaScript", "level": "Advanced" },
-          { "name": "C++", "level": "Intermediate" },
-          { "name": "PHP", "level": "Intermediate" }
+          { "name": "Java", "level": "Intermediate" },
+          { "name": "Python", "level": "Intermediate" },
+          { "name": "JavaScript", "level": "Beginner" },
+          { "name": "C++", "level": "Beginner" },
+          { "name": "PHP", "level": "Beginner" }
         ]
       },
       {
         "name": "Database",
         "pinned": true,
         "items": [
-          { "name": "MySQL", "level": "Advanced" },
-          { "name": "MongoDB", "level": "Intermediate" }
+          { "name": "MySQL", "level": "Intermediate" },
+          { "name": "MongoDB", "level": "Beginner" }
         ]
       },
       {
         "name": "Frontend",
         "items": [
-          { "name": "HTML", "level": "Advanced" },
-          { "name": "CSS", "level": "Advanced" },
-          { "name": "React", "level": "Advanced" },
-          { "name": "Bootstrap", "level": "Intermediate" }
+          { "name": "HTML", "level": "Intermediate" },
+          { "name": "CSS", "level": "Intermediate" },
+          { "name": "React", "level": "Intermediate" }
         ]
       },
       {
         "name": "Backend",
         "items": [
           { "name": "Node.js", "level": "Intermediate" },
-          { "name": "Express.js", "level": "Intermediate" },
-          { "name": "REST API", "level": "Advanced" }
+          { "name": "Express.js", "level": "Beginner" },
+          { "name": "REST API", "level": "Beginner" }
         ]
       },
       {
         "name": "AI",
         "items": [
-          { "name": "TensorFlow", "level": "Advanced" },
-          { "name": "OpenCV", "level": "Advanced" },
-          { "name": "Scikit-learn", "level": "Intermediate" },
-          { "name": "Pandas", "level": "Advanced" },
-          { "name": "NumPy", "level": "Advanced" }
+          { "name": "TensorFlow", "level": "Beginner" },
+          { "name": "OpenCV", "level": "Beginner" },
+          { "name": "Scikit-learn", "level": "Beginner" },
+          { "name": "Pandas", "level": "Intermediate" },
+          { "name": "NumPy", "level": "Intermediate" }
         ]
       },
       {
         "name": "Tools",
         "items": [
-          { "name": "Git", "level": "Advanced" },
-          { "name": "GitHub", "level": "Advanced" },
-          { "name": "VS Code", "level": "Expert" },
-          { "name": "Postman", "level": "Intermediate" },
-          { "name": "Figma", "level": "Intermediate" },
-          { "name": "XAMPP", "level": "Intermediate" },
-          { "name": "ServiceNow", "level": "Advanced" }
+          { "name": "Git", "level": "Intermediate" },
+          { "name": "GitHub", "level": "Intermediate" },
+          { "name": "VS Code", "level": "Intermediate" },
+          { "name": "XAMPP", "level": "Beginner" },
+          { "name": "ServiceNow", "level": "Beginner" }
         ]
       }
     ]
@@ -161,7 +156,7 @@
         "header": "RockGuard",
         "pinned": true,
         "tags": ["TensorFlow", "Python", "OpenCV", "Flask"],
-        "filterTags": ["ai-ml", "deep-learning", "python", "2026"],
+        "filterTags": ["AI-ML", "deep-learning", "python", "2026"],
         "description": "Deep learning based rockfall prediction using multimodal environmental data fusion. Analyzes slope imagery, rainfall intensity, and seismic activity to forecast potential slope hazards.",
         "photo": {
           "shape": "rectangle",
@@ -177,7 +172,7 @@
           {
             "icon": "rocket",
             "label": "Live Demo",
-            "href": "https://example.com",
+            "href": "",
             "trailingIcon": "external-link"
           }
         ]
@@ -187,7 +182,7 @@
         "header": "Detect AI Content",
         "pinned": false,
         "tags": ["TensorFlow", "Python", "OpenCV", "Flask"],
-        "filterTags": ["ai-ml", "deep-learning", "python"],
+        "filterTags": ["AI-ML", "deep-learning", "python"],
         "description": "Deep learning based detection of AI-generated content using metadata analysis and linguistic feature inspection to verify text authenticity.",
         "photo": {
           "shape": "rectangle",
@@ -203,7 +198,7 @@
           {
             "icon": "rocket",
             "label": "Live Demo",
-            "href": "https://example.com",
+            "href": "https://ram-nishal.github.io/ai-content-authenticity-detector-using-metadata/",
             "trailingIcon": "external-link"
           }
         ]
@@ -297,11 +292,11 @@
       {
         "course": "Bachelor of Engineering - Computer Science and Engineering",
         "level": "Undergraduate",
-        "institution": "R.M.K. Engineering College",
+        "institution": "St. Joseph's College of Engineering",
         "board": "Autonomous Institution",
-        "duration": "2023 ΓÇô 2027",
+        "duration": "2023 - 2027",
         "location": "Chennai, Tamil Nadu",
-        "score": "CGPA : --",
+        "score": "CGPA : 7.66",
         "logo": "",
         "document": {
           "icon": "certificate",
@@ -310,14 +305,14 @@
           "downloadUrl": "",
           "fileName": "BE_CSE_Marksheet.pdf"
         },
-        "website": "https://www.rmkec.ac.in"
+        "website": "https://stjosephs.ac.in/index.html"
       },
       {
         "course": "Higher Secondary - Computer Science, Mathematics",
         "level": "Higher Secondary",
-        "institution": "Velammal Vidyalaya",
+        "institution": "Chettinad Vidyashram",
         "board": "CBSE",
-        "duration": "2021 ΓÇô 2023",
+        "duration": "2021 - 2023",
         "location": "Chennai, Tamil Nadu",
         "score": "Percentage : --%",
         "logo": "",
@@ -328,14 +323,14 @@
           "downloadUrl": "",
           "fileName": "Higher_Secondary_Marksheet.pdf"
         },
-        "website": "https://velammalvidyalaya.in"
+        "website": "https://www.chettinadvidyashram.org/"
       },
       {
         "course": "Secondary School",
         "level": "Secondary",
-        "institution": "Velammal Vidyalaya",
+        "institution": "Chettinad Vidyashram",
         "board": "CBSE",
-        "duration": "2020 ΓÇô 2021",
+        "duration": "2020 - 2021",
         "location": "Chennai, Tamil Nadu",
         "score": "Percentage : --%",
         "logo": "",
@@ -346,7 +341,7 @@
           "downloadUrl": "",
           "fileName": "Secondary_School_Marksheet.pdf"
         },
-        "website": "https://velammalvidyalaya.in"
+        "website": "https://www.chettinadvidyashram.org/"
       }
     ]
   },
